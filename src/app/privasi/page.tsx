@@ -4,23 +4,24 @@ import { situs } from "@/lib/situs";
 export const metadata: Metadata = {
   title: "Kebijakan Privasi",
   description:
-    "Kebijakan privasi aplikasi YenRapi: semua data keuangan disimpan " +
-    "terenkripsi hanya di HP pengguna. Internet hanya untuk mengambil kurs.",
+    "Kebijakan privasi aplikasi YenRapi: catatan keuangan disimpan terenkripsi " +
+    "di HP pengguna. Tanpa akun, iklan, atau pelacakan.",
 };
 
-/** Alamat tetap: /privasi.html (dipakai di Google Play). */
+/** Alamat tetap: /privasi.html (dipakai di Google Play dan App Store). */
 export default function PrivasiPage() {
   return (
     <div className="wrap page">
       <div className="prose">
       <article id="id">
         <h1>Kebijakan Privasi</h1>
-        <p className="meta">Diperbarui 12 November 2026 (versi 2.0.0) · Berlaku sejak 22 Oktober 2026 · Aplikasi YenRapi untuk Android</p>
+        <p className="meta">Diperbarui 30 November 2026 (versi 2.2.0) · Berlaku sejak 30 November 2026 · Aplikasi YenRapi untuk Android dan iPhone</p>
 
         <div className="note">
-          <strong>Singkatnya:</strong> semua data keuanganmu disimpan <strong>terenkripsi hanya di HP-mu</strong>.
-          Internet hanya dipakai untuk mengambil angka kurs ¥ → Rp, dan itu bisa dimatikan. Tidak ada akun,
-          iklan, atau alat analitik. Kami (pengembang) <strong>tidak bisa melihat</strong> datamu.
+          <strong>Singkatnya:</strong> catatan keuangan dan fotomu disimpan <strong>terenkripsi di HP-mu</strong> dan
+          tidak dikirim ke kami. Tidak ada akun, iklan, atau pelacakan. Internet dipakai untuk mengambil angka
+          kurs ¥ → Rp (bisa dimatikan), dan pembaca teks dari Google dapat mengirim data teknis pemakaian ke
+          Google.
         </div>
 
         <h2>1. Siapa kami</h2>
@@ -30,36 +31,42 @@ export default function PrivasiPage() {
         <h2>2. Data yang kamu masukkan</h2>
         <p>Data yang kamu catat di aplikasi — misalnya transaksi, saldo rekening, slip gaji, anggaran, target,
         utang, kiriman uang, tagihan, aset, dan foto dokumen — disimpan di penyimpanan internal HP-mu dalam
-        database yang <strong>dienkripsi</strong>. Kunci enkripsinya disimpan di penyimpanan aman Android
-        (Android Keystore). Data ini tidak dikirim ke pengembang atau ke pihak lain.</p>
+        database yang <strong>dienkripsi</strong>. Kunci enkripsinya disimpan di penyimpanan aman HP (Android
+        Keystore, atau Keychain di iPhone). Di iPhone, sisa kunci di Keychain dibersihkan saat aplikasi dipasang
+        ulang. Catatan ini tidak dikirim ke pengembang.</p>
 
-        <h2>3. Internet hanya untuk kurs, tanpa akun, tanpa pelacakan</h2>
+        <h2>3. Internet, tanpa akun, tanpa pelacakan</h2>
         <ul>
-          <li>Mulai versi 2.0.0, YenRapi memakai internet untuk <strong>satu hal saja</strong>: mengambil kurs
-          pasar ¥ → Rp. Versi sebelumnya tidak meminta izin internet sama sekali.</li>
+          <li>YenRapi sendiri memakai internet untuk mengambil kurs pasar ¥ → Rp. Selain itu, pustaka Google
+          ML Kit di dalam aplikasi dapat menghubungi Google (lihat bagian 4).</li>
           <li>Saat aplikasi dibuka dan kurs tersimpan sudah lebih dari 6 jam, aplikasi meminta angka kurs ke
           layanan kurs publik: <a href="https://frankfurter.dev" rel="noopener">Frankfurter</a> (kurs acuan
           Bank Sentral Eropa), dengan <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a>{" "}
-          sebagai cadangan. Permintaan itu <strong>tidak berisi</strong> data keuanganmu, nama, atau ID
+          sebagai cadangan di Android (di iPhone hanya Frankfurter). Permintaan itu <strong>tidak berisi</strong> data keuanganmu, nama, atau ID
           perangkat. Seperti koneksi internet pada umumnya, layanan tersebut dapat melihat alamat IP HP-mu;
           YenRapi tidak menerima atau menyimpan alamat itu.</li>
           <li>Kamu bisa mematikannya di <strong>Pengaturan → Kurs otomatis</strong>. Setelah dimatikan,
-          aplikasi tidak menghubungi internet dan memakai kurs dari kiriman terakhirmu atau kurs perkiraan.</li>
+          YenRapi tidak lagi mengambil kurs dan memakai kurs dari kiriman terakhirmu atau kurs perkiraan.</li>
           <li>Tidak ada pendaftaran atau login.</li>
-          <li>Tidak ada iklan, tidak ada analitik, dan tidak ada pelacakan.</li>
-          <li>Kami tidak menjual atau membagikan data kepada siapa pun.</li>
+          <li>Tidak ada iklan dan tidak ada pelacakan.</li>
+          <li>Kami (pengembang) tidak mengumpulkan, menjual, atau membagikan catatanmu.</li>
         </ul>
 
-        <h2>4. Kamera dan foto</h2>
+        <h2>4. Kamera, foto, dan Google ML Kit</h2>
         <p>Kamera atau galeri hanya dibuka saat kamu memilihnya, misalnya untuk memotret slip gaji, bukti
-        kiriman, atau dokumen. Pembacaan teks dari foto dilakukan <strong>di HP</strong> menggunakan
-        Google ML Kit versi di-perangkat; gambar tidak dikirim ke server. Foto hanya disimpan jika kamu
-        memilih menyimpannya, dan disimpan terenkripsi.</p>
+        kiriman, atau dokumen. Teks dari foto dibaca <strong>di HP</strong> memakai Google ML Kit. Menurut
+        Google, foto dan hasil bacaannya tidak dikirim ke server Google.</p>
+        <p>Namun ML Kit <strong>mengirim data teknis</strong> kepada Google, antara lain informasi perangkat dan
+        aplikasi, pengenal per pemasangan, performa, pengaturan fitur, jenis kejadian, dan kode kesalahan.
+        Google memakainya untuk mengukur performa, memperbaiki dan merawat layanannya, serta mendeteksi
+        penyalahgunaan. Pemrosesan ini mengikuti{" "}
+        <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.</p>
+        <p>Foto hanya disimpan jika kamu memilih menyimpannya, dan disimpan terenkripsi.</p>
 
-        <h2>5. Kunci aplikasi dan sidik jari</h2>
-        <p>Jika kamu menyalakan kunci aplikasi, pemeriksaan sidik jari, wajah, atau PIN dilakukan oleh sistem
-        Android. YenRapi hanya menerima hasil “berhasil” atau “gagal”; data biometrik tidak pernah diterima
-        atau disimpan oleh aplikasi.</p>
+        <h2>5. Kunci aplikasi dan biometrik</h2>
+        <p>Jika kamu menyalakan kunci aplikasi, pemeriksaan sidik jari, wajah, PIN, atau kode sandi dilakukan
+        oleh sistem HP (Android atau iOS). YenRapi hanya menerima hasil “berhasil” atau “gagal”; data biometrik
+        tidak pernah diterima atau disimpan oleh aplikasi.</p>
 
         <h2>6. Pengingat</h2>
         <p>Pengingat tagihan dan dokumen adalah notifikasi lokal yang dijadwalkan di HP-mu. Pengingat mati
@@ -109,13 +116,13 @@ export default function PrivasiPage() {
 
       <article id="en" lang="en">
         <h1>Privacy Policy</h1>
-        <p className="meta">Updated November 12, 2026 (version 2.0.0) · Effective October 22, 2026 · YenRapi for Android</p>
+        <p className="meta">Updated November 30, 2026 (version 2.2.0) · Effective November 30, 2026 · YenRapi for Android and iPhone</p>
 
         <div className="note">
-          <strong>In short:</strong> all your financial data is stored <strong>encrypted, only on your
-          phone</strong>. The internet is used only to fetch the ¥ → Rp exchange rate, and you can turn that
-          off. No accounts, no ads, no analytics.
-          We (the developer) <strong>cannot see</strong> your data.
+          <strong>In short:</strong> your financial records and photos are stored <strong>encrypted on your
+          phone</strong> and are not sent to us. No accounts, no ads, no tracking. The internet is used to fetch
+          the ¥ → Rp exchange rate (can be turned off), and Google’s text-recognition library may send technical
+          usage data to Google.
         </div>
 
         <h2>1. Who we are</h2>
@@ -125,36 +132,42 @@ export default function PrivasiPage() {
         <h2>2. Data you enter</h2>
         <p>Everything you record in the app — such as transactions, account balances, payslips, budgets,
         goals, debts, remittances, bills, assets and document photos — is stored in your phone’s internal
-        storage in an <strong>encrypted</strong> database. The encryption key is kept in Android’s secure
-        storage (Android Keystore). This data is not sent to the developer or to anyone else.</p>
+        storage in an <strong>encrypted</strong> database. The encryption key is kept in your phone’s secure
+        storage (Android Keystore, or the Keychain on iPhone). On iPhone, leftover Keychain keys are cleared when
+        the app is reinstalled. These records are not sent to the developer.</p>
 
-        <h2>3. Internet only for exchange rates, no accounts, no tracking</h2>
+        <h2>3. Internet, no accounts, no tracking</h2>
         <ul>
-          <li>Starting with version 2.0.0, YenRapi uses the internet for <strong>one thing only</strong>:
-          fetching the market ¥ → Rp exchange rate. Earlier versions did not request internet access at all.</li>
+          <li>YenRapi itself uses the internet to fetch the market ¥ → Rp rate. In addition, the Google ML Kit
+          library inside the app may contact Google (see section 4).</li>
           <li>When the app is opened and the saved rate is more than 6 hours old, it asks a public exchange-rate
           service for the rate: <a href="https://frankfurter.dev" rel="noopener">Frankfurter</a> (European
           Central Bank reference rates), with <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a>{" "}
-          as a fallback. The request <strong>contains none</strong> of your financial data, name or device ID.
+          as a fallback on Android (iPhone uses Frankfurter only). The request <strong>contains none</strong> of your financial data, name or device ID.
           As with any internet connection, the service can see your phone&rsquo;s IP address; YenRapi does not
           receive or store it.</li>
           <li>You can turn this off in <strong>Settings → Automatic rate</strong> (Pengaturan → Kurs otomatis).
-          When it is off, the app does not connect to the internet and uses the rate from your last remittance
-          or an estimated rate.</li>
+          When it is off, YenRapi no longer fetches rates and uses the rate from your last remittance or an
+          estimated rate.</li>
           <li>No sign-up or login.</li>
-          <li>No ads, no analytics, no tracking.</li>
-          <li>We do not sell or share data with anyone.</li>
+          <li>No ads and no tracking.</li>
+          <li>We (the developer) do not collect, sell, or share your records.</li>
         </ul>
 
-        <h2>4. Camera and photos</h2>
+        <h2>4. Camera, photos, and Google ML Kit</h2>
         <p>The camera or gallery opens only when you choose to, for example to photograph a payslip, a
-        remittance receipt or a document. Text recognition runs <strong>on the device</strong> using the
-        on-device version of Google ML Kit; images are not sent to any server. Photos are kept only if you
-        choose to save them, and are stored encrypted.</p>
+        remittance receipt or a document. Text is read <strong>on your phone</strong> using Google ML Kit.
+        According to Google, your images and the recognition results are not sent to Google’s servers.</p>
+        <p>ML Kit <strong>does send technical data</strong> to Google, such as device and app information,
+        per-installation identifiers, performance, feature settings, event types, and error codes. Google uses it
+        to measure performance, improve and maintain its services, and detect misuse. This processing is covered
+        by{" "}<a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a>.</p>
+        <p>Photos are kept only if you choose to save them, and are stored encrypted.</p>
 
         <h2>5. App lock and biometrics</h2>
-        <p>If you turn on the app lock, fingerprint, face or PIN checks are performed by Android. YenRapi only
-        receives a “success” or “failure” result; biometric data is never received or stored by the app.</p>
+        <p>If you turn on the app lock, fingerprint, face, PIN or passcode checks are performed by your phone’s
+        system (Android or iOS). YenRapi only receives a “success” or “failure” result; biometric data is never
+        received or stored by the app.</p>
 
         <h2>6. Reminders</h2>
         <p>Bill and document reminders are local notifications scheduled on your phone. They are off by
