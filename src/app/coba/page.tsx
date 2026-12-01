@@ -6,7 +6,7 @@ export const metadata: Metadata = situs.playStore
   ? {
       title: "Pasang YenRapi",
       description:
-        "YenRapi sudah ada di Google Play. Gratis, tanpa akun, dan datanya tersimpan di HP sendiri.",
+        "YenRapi sudah ada di Google Play dan App Store. Gratis, tanpa akun, dan datanya tersimpan di HP sendiri.",
     }
   : {
       title: "Coba YenRapi duluan",
@@ -22,18 +22,22 @@ export default function CobaPage() {
 function SudahTayang({ play }: { play: string }) {
   return (
     <div className="wrap page prose">
-      <h1>YenRapi sudah ada di Google Play 📱</h1>
+      <h1>YenRapi sudah bisa dipasang 📱</h1>
       <p>
-        Alhamdulillah, sekarang YenRapi bisa dipasang semua orang langsung dari{" "}
-        <strong>Play Store</strong>. Gratis, tanpa akun, dan catatanmu tersimpan
-        di HP sendiri.
+        Alhamdulillah, sekarang YenRapi bisa dipasang langsung dari{" "}
+        <strong>Play Store</strong> (Android) dan <strong>App Store</strong>{" "}
+        (iPhone). Gratis, tanpa akun, dan catatanmu tersimpan di HP sendiri.
       </p>
       <p className="muted">
-        Untuk sekarang baru HP <strong>Android</strong>. Versi iPhone belum ada.
+        iPhone perlu iOS 15.5 atau lebih baru. Versi iPhone tersedia di App
+        Store Jepang dan Indonesia.
       </p>
       <p>
         <a className="btn btn-accent" href={play} rel="noopener">
           Buka di Google Play
+        </a>{" "}
+        <a className="btn btn-accent" href={situs.appStore} rel="noopener">
+          Buka di App Store
         </a>
       </p>
 
@@ -85,7 +89,8 @@ function UjiTertutup() {
         <strong>Play Store</strong>, bukan file dari luar.
       </p>
       <p className="muted">
-        Untuk sekarang baru HP <strong>Android</strong>. Versi iPhone belum ada.
+        Uji tertutup ini khusus HP <strong>Android</strong>. Pengguna iPhone bisa
+        memasang lewat <a href={situs.appStore} rel="noopener">App Store</a>.
       </p>
 
       <article>

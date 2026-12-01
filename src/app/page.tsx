@@ -74,7 +74,7 @@ export default function BerandaPage() {
         <div className={styles.heroTeks}>
           <span className={styles.chip}>
             <Ikon nama="jam" ukuran={14} tebal={2.4} />
-            {situs.playStore ? "Android · Gratis" : "Uji tertutup · Android"}
+            {situs.playStore ? "Android & iPhone · Gratis" : "Uji tertutup · Android"}
           </span>
           <h1>
             Kerja jauh dari rumah, niatnya untuk keluarga.{" "}
@@ -90,6 +90,10 @@ export default function BerandaPage() {
             {situs.playStore ? "Unduh di Google Play" : "Coba duluan di Android"}
             <Ikon nama="panah" ukuran={18} tebal={2.4} />
           </Link>
+          <a className={styles.tombolUtama} href={situs.appStore} rel="noopener">
+            Unduh di App Store
+            <Ikon nama="panah" ukuran={18} tebal={2.4} />
+          </a>
           <ul className={styles.janji} aria-label="Janji YenRapi">
             {janji.map((j) => (
               <li key={j.teks}>

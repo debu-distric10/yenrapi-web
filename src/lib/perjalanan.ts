@@ -512,11 +512,4 @@ export const rencana: LajurRencana[] = [
       { judul: "Backup versi baru", isi: "Pindah HP dan memulihkan data jadi lebih mudah." },
     ],
   },
-  {
-    ikon: "💭",
-    judul: "Nanti",
-    item: [
-      { judul: "Versi iPhone", isi: "Setelah versi Android stabil." },
-    ],
-  },
 ];

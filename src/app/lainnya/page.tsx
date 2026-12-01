@@ -15,7 +15,7 @@ const daftar: { href: string; ikon: NamaIkon; judul: string; isi: string }[] = [
     href: "/coba",
     ikon: "hp",
     judul: situs.playStore ? "Pasang aplikasinya" : "Coba aplikasinya",
-    isi: situs.playStore ? "Gratis di Google Play, Android" : "Ikut uji tertutup di Android",
+    isi: situs.playStore ? "Gratis di Google Play dan App Store" : "Ikut uji tertutup di Android",
   },
   {
     href: "/pakai",

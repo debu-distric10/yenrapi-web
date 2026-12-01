@@ -80,7 +80,7 @@ export default function DukungPage() {
       <h2>Dukungan lain yang juga berarti</h2>
       <ul>
         <li>Ceritakan YenRapi ke teman kerja atau grup komunitas.</li>
-        <li>Beri ulasan di Google Play setelah aplikasinya tayang.</li>
+        <li>Beri ulasan di Google Play atau App Store.</li>
         <li>
           Kirim saran atau laporan masalah ke{" "}
           <a href={`mailto:${situs.email}`}>{situs.email}</a>.

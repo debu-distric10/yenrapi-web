@@ -8,6 +8,8 @@ export const situs = {
     "https://play.google.com/store/apps/details?id=com.yenrapi.app" as
       | string
       | null,
+  /** Tayang 1 Desember 2026, di App Store Jepang dan Indonesia. */
+  appStore: "https://apps.apple.com/jp/app/id6840975702",
   /** Uji tertutup: gabung grup dulu, lalu daftar jadi penguji di Play. */
   ujiCoba: {
     grup: "https://groups.google.com/g/yenrapi",
