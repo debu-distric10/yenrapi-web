@@ -131,7 +131,7 @@ export function KalkulatorBonus() {
         )}
         <CatatanPerkiraan
           butir={[
-            "Sumber: 国税庁 賞与に対する源泉徴収税額の算出率の表（令和8年分）, tarif 協会けんぽ 令和8年度, 厚生年金 18,3%, 雇用保険 0,5%.",
+            `Sumber: 国税庁 賞与に対する源泉徴収税額の算出率の表（令和8年分・令和9年分, menurut bulan dibayar）, tarif 協会けんぽ 令和8年度, 厚生年金 18,3%, 雇用保険 0,5%.`,
             "Iuran dihitung dari 標準賞与額 (bonus dibulatkan ke bawah per ¥1.000). 厚生年金 dibatasi ¥1,5 juta per bonus; 健康保険 ¥5,73 juta per tahun (April–Maret).",
             "Pajak memakai 甲欄 (sudah menyerahkan 扶養控除等申告書).",
           ]}
@@ -202,6 +202,7 @@ export function KalkulatorNenkin() {
           "Syarat: bukan WNJ, ikut ≥ 6 bulan, belum 10 tahun, sudah tidak punya alamat di Jepang. Klaim paling lambat 2 tahun setelah pindah dari Jepang.",
           "Mengklaim berarti seluruh masa kepesertaan pensiun di Jepang hilang (tidak bisa digabung untuk pensiun nanti).",
           "Pajak 20,42% bisa diminta kembali lewat 「退職所得の選択課税」 dengan menunjuk 納税管理人 sebelum meninggalkan Jepang.",
+          "Aturan akan berubah: UU pensiun 2025 (令和7年法律第74号) menaikkan batas menjadi 8 tahun (96 bulan) dan menunda klaim selama izin masuk kembali (再入国許可) masih berlaku. Tanggal mulainya belum ditetapkan (paling lambat 2029). Cek 日本年金機構 sebelum mengklaim.",
         ]}
       />
     </div>

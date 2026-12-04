@@ -161,18 +161,75 @@ export function employmentInsuranceFor(
   return remainder * 2 > denominator ? whole + 1 : whole;
 }
 
-/** Pajak bulanan 月額表 甲欄 (電算機計算の特例 令和8年分). */
-export function monthlyIncomeTax2026(
+// =============================================================================
+// Tabel pajak per tahun gaji dibayar (sama dengan income_tax_tables.dart)
+// =============================================================================
+
+export type IncomeTaxTable = {
+  name: string;
+  employmentMinUpTo: number;
+  employmentMin: number;
+  basicFirst: number;
+  bonusBounds: number[][];
+};
+
+/** 令和8年分 (gaji dibayar 2026). */
+export const reiwa8: IncomeTaxTable = {
+  name: "令和8年分",
+  employmentMinUpTo: 158333,
+  employmentMin: 54167,
+  basicFirst: 48334,
+  bonusBounds: [
+    [0, 82, 94, 260, 309, 342, 372, 402, 433, 520, 605, 684, 715, 752, 795, 854, 922, 1318, 1521, 2621, 3495],
+    [0, 107, 250, 289, 346, 373, 401, 430, 463, 520, 621, 705, 739, 778, 821, 882, 952, 1342, 1526, 2645, 3527],
+    [0, 143, 276, 321, 377, 400, 426, 457, 492, 525, 636, 728, 764, 804, 848, 910, 983, 1367, 1526, 2669, 3559],
+    [0, 181, 300, 354, 405, 424, 452, 484, 517, 550, 651, 751, 788, 830, 876, 938, 1013, 1391, 1538, 2693, 3590],
+    [0, 218, 300, 387, 431, 452, 477, 509, 540, 577, 666, 774, 813, 856, 903, 966, 1044, 1416, 1555, 2716, 3622],
+    [0, 251, 304, 412, 457, 479, 503, 531, 564, 604, 681, 798, 838, 881, 930, 994, 1074, 1440, 1555, 2740, 3654],
+    [0, 284, 343, 438, 483, 505, 527, 553, 589, 630, 697, 821, 862, 907, 957, 1022, 1104, 1464, 1555, 2764, 3685],
+    [0, 317, 383, 463, 508, 529, 552, 578, 614, 657, 708, 845, 887, 933, 985, 1051, 1135, 1489, 1583, 2788, 3717],
+  ],
+};
+
+/** 令和9年分以降 (gaji dibayar mulai Januari 2027). 国税庁, 告示第127号. */
+export const reiwa9: IncomeTaxTable = {
+  name: "令和9年分",
+  employmentMinUpTo: 169444,
+  employmentMin: 57500,
+  basicFirst: 51667,
+  bonusBounds: [
+    [0, 87, 100, 263, 313, 346, 375, 405, 436, 520, 607, 686, 717, 755, 797, 857, 925, 1321, 1521, 2621, 3495],
+    [0, 112, 253, 292, 349, 376, 404, 432, 466, 520, 622, 707, 742, 781, 824, 885, 956, 1345, 1526, 2645, 3527],
+    [0, 147, 279, 325, 380, 402, 429, 460, 495, 528, 637, 730, 766, 807, 851, 913, 986, 1369, 1526, 2669, 3559],
+    [0, 185, 300, 357, 408, 427, 454, 487, 519, 553, 653, 753, 791, 832, 878, 941, 1016, 1394, 1538, 2693, 3590],
+    [0, 222, 300, 390, 434, 455, 480, 511, 542, 580, 668, 777, 816, 858, 906, 969, 1047, 1418, 1555, 2716, 3622],
+    [0, 255, 308, 415, 460, 482, 505, 533, 567, 607, 683, 800, 840, 884, 933, 997, 1077, 1443, 1555, 2740, 3654],
+    [0, 287, 347, 440, 486, 508, 530, 555, 592, 633, 698, 824, 865, 910, 960, 1025, 1108, 1467, 1555, 2764, 3685],
+    [0, 320, 387, 466, 510, 532, 555, 580, 617, 660, 710, 847, 889, 936, 988, 1054, 1138, 1491, 1583, 2788, 3717],
+  ],
+};
+
+/** Tabel menurut tahun gaji/bonus dibayar. */
+export function incomeTaxTableForYear(payYear: number): IncomeTaxTable {
+  return payYear >= 2027 ? reiwa9 : reiwa8;
+}
+
+/** Tahun dari `payMonth` (tahun × 12 + bulan 0–11). */
+export const payYearOf = (payMonth: number) => Math.floor(payMonth / 12);
+
+/** Pajak bulanan 月額表 甲欄 (電算機計算の特例) menurut [table]. */
+export function monthlyIncomeTax(
   afterInsurance: number,
   dependents = 0,
+  table: IncomeTaxTable = reiwa8,
 ): number {
   const a = afterInsurance;
   if (a <= 0) return 0;
   const ceilPercent = (value: number, percent: number) =>
     idiv(value * percent + 99, 100);
   const employmentDeduction =
-    a <= 158333
-      ? 54167
+    a <= table.employmentMinUpTo
+      ? table.employmentMin
       : a <= 299999
         ? ceilPercent(a, 30) + 6667
         : a <= 549999
@@ -182,7 +239,7 @@ export function monthlyIncomeTax2026(
             : 162500;
   const basicDeduction =
     a <= 2120833
-      ? 48334
+      ? table.basicFirst
       : a <= 2162499
         ? 40000
         : a <= 2204166
@@ -241,7 +298,11 @@ export function calculateDeductions(input: DeductionInput): DeductionResult {
 
   const insurance = healthAndCare + childSupport + pension + employment;
   const taxable = grossPay - nonTaxableCommute - insurance;
-  const incomeTax = monthlyIncomeTax2026(taxable, dependents);
+  const incomeTax = monthlyIncomeTax(
+    taxable,
+    dependents,
+    incomeTaxTableForYear(payYearOf(payMonth)),
+  );
 
   const socialInsurance = healthOnly + care + childSupport + pension + employment;
   const totalDeductions = socialInsurance + incomeTax;
@@ -273,16 +334,6 @@ const bonusTaxRates = [
   24504, 26546, 28588, 30630, 32672, 35735, 38798, 41861, 45945,
 ];
 
-const bonusTaxBounds: number[][] = [
-  [0, 82, 94, 260, 309, 342, 372, 402, 433, 520, 605, 684, 715, 752, 795, 854, 922, 1318, 1521, 2621, 3495],
-  [0, 107, 250, 289, 346, 373, 401, 430, 463, 520, 621, 705, 739, 778, 821, 882, 952, 1342, 1526, 2645, 3527],
-  [0, 143, 276, 321, 377, 400, 426, 457, 492, 525, 636, 728, 764, 804, 848, 910, 983, 1367, 1526, 2669, 3559],
-  [0, 181, 300, 354, 405, 424, 452, 484, 517, 550, 651, 751, 788, 830, 876, 938, 1013, 1391, 1538, 2693, 3590],
-  [0, 218, 300, 387, 431, 452, 477, 509, 540, 577, 666, 774, 813, 856, 903, 966, 1044, 1416, 1555, 2716, 3622],
-  [0, 251, 304, 412, 457, 479, 503, 531, 564, 604, 681, 798, 838, 881, 930, 994, 1074, 1440, 1555, 2740, 3654],
-  [0, 284, 343, 438, 483, 505, 527, 553, 589, 630, 697, 821, 862, 907, 957, 1022, 1104, 1464, 1555, 2764, 3685],
-  [0, 317, 383, 463, 508, 529, 552, 578, 614, 657, 708, 845, 887, 933, 985, 1051, 1135, 1489, 1583, 2788, 3717],
-];
 
 const clamp = (v: number, lo: number, hi: number) =>
   Math.min(Math.max(v, lo), hi);
@@ -290,8 +341,9 @@ const clamp = (v: number, lo: number, hi: number) =>
 export function bonusTaxRate(
   previousMonthAfterInsurance: number,
   dependents = 0,
+  table: IncomeTaxTable = reiwa8,
 ): number {
-  const bounds = bonusTaxBounds[clamp(dependents, 0, 7)];
+  const bounds = table.bonusBounds[clamp(dependents, 0, 7)];
   let index = 0;
   for (let i = 0; i < bounds.length; i++) {
     if (previousMonthAfterInsurance >= bounds[i] * 1000) index = i;
@@ -356,7 +408,11 @@ export function calculateBonus({
     previousMonthAfterInsurance > 0 &&
     afterInsurance <= previousMonthAfterInsurance * 10;
   const taxRate = tableApplies
-    ? bonusTaxRate(previousMonthAfterInsurance, dependents)
+    ? bonusTaxRate(
+        previousMonthAfterInsurance,
+        dependents,
+        incomeTaxTableForYear(payYearOf(payMonth)),
+      )
     : null;
   const incomeTax =
     taxRate === null

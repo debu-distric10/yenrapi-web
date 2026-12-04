@@ -159,7 +159,7 @@ export function Potongan({
         )}
         <CatatanPerkiraan
           butir={[
-            `${aturan2026.label}. Sumber: 協会けんぽ 令和8年度, 日本年金機構, 厚生労働省, 国税庁 令和8年分 電算機計算の特例.`,
+            `${aturan2026.label}. Sumber: 協会けんぽ 令和8年度, 日本年金機構, 厚生労働省, 国税庁 電算機計算の特例 令和8年分 (gaji 2026) dan 令和9年分 (gaji mulai 2027).`,
             "Iuran asuransi dihitung dari 標準報酬月額 (tingkat gaji). Perusahaan menetapkannya dari rata-rata April–Juni, jadi bisa berbeda dari gaji bulan ini.",
             "子ども・子育て支援金 0,23% mulai gaji April 2026.",
             "Pajak memakai 甲欄 (sudah menyerahkan 扶養控除等申告書). Tanggungan di Indonesia hanya dihitung jika dokumennya diterima perusahaan. Pajak sebenarnya disesuaikan saat 年末調整.",

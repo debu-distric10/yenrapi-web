@@ -15,8 +15,9 @@ import {
   estimateIdr,
   estimateYen,
   hourlyFromMonthly,
+  incomeTaxTableForYear,
   jamKeMenit,
-  monthlyIncomeTax2026,
+  monthlyIncomeTax,
   nationalPensionLumpSum,
   parseRate,
 } from "./hitung";
@@ -55,9 +56,14 @@ describe("sama dengan aplikasi", () => {
 
   it(`pajak bulanan (${kasus.incomeTax.length} contoh)`, () => {
     for (const c of kasus.incomeTax) {
-      expect(monthlyIncomeTax2026(c.afterInsurance, c.dependents)).toBe(
-        c.expected,
-      );
+      expect(
+        monthlyIncomeTax(
+          c.afterInsurance,
+          c.dependents,
+          incomeTaxTableForYear(c.payYear),
+        ),
+        JSON.stringify(c),
+      ).toBe(c.expected);
     }
   });
 

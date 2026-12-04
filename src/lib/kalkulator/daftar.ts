@@ -26,7 +26,7 @@ export const daftarKalkulator = [
     judul: "Kalkulator Bonus",
     ringkas: "Perkiraan bonus (賞与) bersih.",
     deskripsi:
-      "Hitung perkiraan bonus bersih (賞与) di Jepang: iuran asuransi dan pajak bonus menurut tabel 令和8年分.",
+      "Hitung perkiraan bonus bersih (賞与) di Jepang: iuran asuransi dan pajak bonus menurut tabel resmi 国税庁 (令和8年分 dan 令和9年分).",
   },
   {
     slug: "pajak-penduduk",
