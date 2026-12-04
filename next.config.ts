@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
-// Situs statis (tanpa server) untuk GitHub Pages. BASE_PATH diisi saat build
-// di GitHub Actions ("/yenrapi-web"); kosong untuk `npm run dev` dan untuk
-// domain sendiri nanti.
+// Situs statis (tanpa server) untuk GitHub Pages di yenrapi.rapikita.com.
+// BASE_PATH kosong (domain sendiri); hanya diisi bila situs dipasang di
+// sub-folder, mis. "/yenrapi-web" seperti sebelum 5 Des 2026.
 const nextConfig: NextConfig = {
   output: "export",
   basePath: process.env.BASE_PATH ?? "",
