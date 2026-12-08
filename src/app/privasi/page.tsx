@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Kebijakan Privasi",
   description:
     "Kebijakan privasi aplikasi YenRapi: catatan keuangan disimpan terenkripsi " +
-    "di HP pengguna. Tanpa akun, iklan, atau pelacakan.",
+    "di HP pengguna. Tanpa akun YenRapi, iklan, atau pelacakan.",
 };
 
 /** Alamat tetap: /privasi.html (dipakai di Google Play dan App Store). */
@@ -15,13 +15,13 @@ export default function PrivasiPage() {
       <div className="prose">
       <article id="id">
         <h1>Kebijakan Privasi</h1>
-        <p className="meta">Diperbarui 30 November 2026 (versi 2.2.0) · Berlaku sejak 30 November 2026 · Aplikasi YenRapi untuk Android dan iPhone</p>
+        <p className="meta">Diperbarui 8 Desember 2026 (termasuk cadangan Google Drive, mulai versi 2.3.0) · Berlaku sejak 8 Desember 2026 · Aplikasi YenRapi untuk Android dan iPhone</p>
 
         <div className="note">
           <strong>Singkatnya:</strong> catatan keuangan dan fotomu disimpan <strong>terenkripsi di HP-mu</strong> dan
-          tidak dikirim ke kami. Tidak ada akun, iklan, atau pelacakan. Internet dipakai untuk mengambil angka
-          kurs ¥ → Rp (bisa dimatikan), dan pembaca teks dari Google dapat mengirim data teknis pemakaian ke
-          Google.
+          tidak dikirim ke kami. Tidak ada akun YenRapi, iklan, atau pelacakan. Internet dipakai untuk mengambil angka
+          kurs ¥ → Rp (bisa dimatikan) dan, hanya kalau kamu menyalakannya, untuk menyimpan cadangan terkunci ke
+          Google Drive milikmu. Pustaka Google di dalam aplikasi dapat mengirim data teknis ke Google.
         </div>
 
         <h2>1. Siapa kami</h2>
@@ -35,9 +35,9 @@ export default function PrivasiPage() {
         Keystore, atau Keychain di iPhone). Di iPhone, sisa kunci di Keychain dibersihkan saat aplikasi dipasang
         ulang. Catatan ini tidak dikirim ke pengembang.</p>
 
-        <h2>3. Internet, tanpa akun, tanpa pelacakan</h2>
+        <h2>3. Internet, tanpa akun YenRapi, tanpa pelacakan</h2>
         <ul>
-          <li>YenRapi sendiri memakai internet untuk mengambil kurs pasar ¥ → Rp. Selain itu, pustaka Google
+          <li>YenRapi sendiri memakai internet untuk mengambil kurs pasar ¥ → Rp dan, bila kamu menyalakannya, untuk cadangan Google Drive (bagian 7). Selain itu, pustaka Google
           ML Kit di dalam aplikasi dapat menghubungi Google (lihat bagian 4).</li>
           <li>Saat aplikasi dibuka dan kurs tersimpan sudah lebih dari 6 jam, aplikasi meminta angka kurs ke
           layanan kurs publik: <a href="https://frankfurter.dev" rel="noopener">Frankfurter</a> (kurs acuan
@@ -47,7 +47,8 @@ export default function PrivasiPage() {
           YenRapi tidak menerima atau menyimpan alamat itu.</li>
           <li>Kamu bisa mematikannya di <strong>Pengaturan → Kurs otomatis</strong>. Setelah dimatikan,
           YenRapi tidak lagi mengambil kurs dan memakai kurs dari kiriman terakhirmu atau kurs perkiraan.</li>
-          <li>Tidak ada pendaftaran atau login.</li>
+          <li>Tidak ada pendaftaran di YenRapi. Masuk dengan Google hanya opsional, untuk cadangan ke Google Drive
+          (lihat bagian 7).</li>
           <li>Tidak ada iklan dan tidak ada pelacakan.</li>
           <li>Kami (pengembang) tidak mengumpulkan, menjual, atau membagikan catatanmu.</li>
         </ul>
@@ -74,14 +75,24 @@ export default function PrivasiPage() {
 
         <h2>7. File backup</h2>
         <p>File backup hanya dibuat jika kamu memintanya. File itu dienkripsi dengan password yang kamu
-        pilih (password tidak disimpan oleh aplikasi) dan disimpan di tempat yang kamu pilih. Jika kamu
+        pilih (untuk file backup manual, password tidak disimpan oleh aplikasi) dan disimpan di tempat yang kamu pilih. Jika kamu
         menyimpannya di layanan penyimpanan lain (misalnya Google Drive), file tersebut tunduk pada
         kebijakan layanan itu, tetapi isinya tetap terenkripsi.</p>
+        <p><strong>Cadangan ke Google Drive (opsional, mati secara bawaan).</strong> Kalau kamu menyalakannya, kamu
+        masuk dengan akun Google dan memberi izin hanya ke folder tersembunyi milik aplikasi di Google Drive-mu.
+        YenRapi tidak bisa melihat file Drive lainnya. Cadangan dikunci di HP dengan passwordmu sebelum diunggah.
+        Cadangan otomatis berjalan saat aplikasi dibuka, paling sering seminggu sekali, bila ada perubahan data.
+        Supaya bisa otomatis, password disimpan di penyimpanan aman HP-mu dan dihapus saat cadangan otomatis
+        dimatikan. Alamat email akunmu ditampilkan di aplikasi. Kami tidak menerima email, password, atau isi
+        cadanganmu. Proses masuk ditangani pustaka Google, yang dapat mengumpulkan data akun dan perangkat menurut{" "}
+        <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.</p>
 
         <h2>8. Menghapus data</h2>
         <ul>
           <li>Buka <strong>Pengaturan → Hapus semua data</strong> untuk menghapus semua data dan foto dari HP.</li>
           <li>Menghapus (uninstall) aplikasi juga menghapus semua datanya dari HP.</li>
+          <li>Cadangan di Google Drive bisa dihapus lewat <strong>Backup → Matikan → “Hapus juga”</strong>, atau lewat
+          pengaturan akun Google.</li>
           <li>File backup yang kamu simpan sendiri tidak ikut terhapus; hapus file itu secara manual jika
           tidak diperlukan.</li>
         </ul>
@@ -116,13 +127,13 @@ export default function PrivasiPage() {
 
       <article id="en" lang="en">
         <h1>Privacy Policy</h1>
-        <p className="meta">Updated November 30, 2026 (version 2.2.0) · Effective November 30, 2026 · YenRapi for Android and iPhone</p>
+        <p className="meta">Updated December 8, 2026 (includes Google Drive backup, from version 2.3.0) · Effective December 8, 2026 · YenRapi for Android and iPhone</p>
 
         <div className="note">
           <strong>In short:</strong> your financial records and photos are stored <strong>encrypted on your
-          phone</strong> and are not sent to us. No accounts, no ads, no tracking. The internet is used to fetch
-          the ¥ → Rp exchange rate (can be turned off), and Google’s text-recognition library may send technical
-          usage data to Google.
+          phone</strong> and are not sent to us. No YenRapi account, no ads, no tracking. The internet is used to fetch
+          the ¥ → Rp exchange rate (can be turned off) and, only if you turn it on, to keep a locked backup in your
+          own Google Drive. Google libraries inside the app may send technical data to Google.
         </div>
 
         <h2>1. Who we are</h2>
@@ -136,9 +147,9 @@ export default function PrivasiPage() {
         storage (Android Keystore, or the Keychain on iPhone). On iPhone, leftover Keychain keys are cleared when
         the app is reinstalled. These records are not sent to the developer.</p>
 
-        <h2>3. Internet, no accounts, no tracking</h2>
+        <h2>3. Internet, no YenRapi account, no tracking</h2>
         <ul>
-          <li>YenRapi itself uses the internet to fetch the market ¥ → Rp rate. In addition, the Google ML Kit
+          <li>YenRapi itself uses the internet to fetch the market ¥ → Rp rate and, if you turn it on, for Google Drive backup (section 7). In addition, the Google ML Kit
           library inside the app may contact Google (see section 4).</li>
           <li>When the app is opened and the saved rate is more than 6 hours old, it asks a public exchange-rate
           service for the rate: <a href="https://frankfurter.dev" rel="noopener">Frankfurter</a> (European
@@ -149,7 +160,8 @@ export default function PrivasiPage() {
           <li>You can turn this off in <strong>Settings → Automatic rate</strong> (Pengaturan → Kurs otomatis).
           When it is off, YenRapi no longer fetches rates and uses the rate from your last remittance or an
           estimated rate.</li>
-          <li>No sign-up or login.</li>
+          <li>There is no YenRapi sign-up. Signing in with Google is optional and only used for Google Drive backup
+          (see section 7).</li>
           <li>No ads and no tracking.</li>
           <li>We (the developer) do not collect, sell, or share your records.</li>
         </ul>
@@ -174,16 +186,25 @@ export default function PrivasiPage() {
         default and can be turned on or off in Settings.</p>
 
         <h2>7. Backup files</h2>
-        <p>A backup file is created only when you ask for one. It is encrypted with a password you choose (the
-        app does not store the password) and saved wherever you choose. If you keep it in another storage
+        <p>A backup file is created only when you ask for one. It is encrypted with a password you choose (for manual backup files, the app does not store the password) and saved wherever you choose. If you keep it in another storage
         service (such as Google Drive), that service’s policy applies to the file, but its contents remain
         encrypted.</p>
+        <p><strong>Google Drive backup (optional, off by default).</strong> If you turn it on, you sign in with Google
+        and grant access only to the app’s own hidden folder in your Google Drive. YenRapi cannot see your other
+        Drive files. Backups are locked on your phone with your password before upload. Automatic backup runs when
+        the app is opened, at most once a week, if your data changed. To make this possible, the password is kept in
+        your phone’s secure storage and removed when automatic backup is turned off. Your account email is shown in
+        the app. We never receive your email, password, or backup contents. Sign-in is handled by Google’s library,
+        which may collect account and device data under{" "}
+        <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a>.</p>
 
         <h2>8. Deleting your data</h2>
         <ul>
           <li>Open <strong>Settings → Delete all data</strong> (Pengaturan → Hapus semua data) to erase all
           data and photos from the phone.</li>
           <li>Uninstalling the app also removes all of its data from the phone.</li>
+          <li>You can delete Drive backups via <strong>Backup → Turn off → “Delete too”</strong> (Matikan → “Hapus
+          juga”), or in your Google account settings.</li>
           <li>Backup files you saved yourself are not deleted automatically; delete them manually if no
           longer needed.</li>
         </ul>
