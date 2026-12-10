@@ -221,7 +221,7 @@ export const payYearOf = (payMonth: number) => Math.floor(payMonth / 12);
 export function monthlyIncomeTax(
   afterInsurance: number,
   dependents = 0,
-  table: IncomeTaxTable = reiwa8,
+  table: IncomeTaxTable,
 ): number {
   const a = afterInsurance;
   if (a <= 0) return 0;
@@ -341,7 +341,7 @@ const clamp = (v: number, lo: number, hi: number) =>
 export function bonusTaxRate(
   previousMonthAfterInsurance: number,
   dependents = 0,
-  table: IncomeTaxTable = reiwa8,
+  table: IncomeTaxTable,
 ): number {
   const bounds = table.bonusBounds[clamp(dependents, 0, 7)];
   let index = 0;
