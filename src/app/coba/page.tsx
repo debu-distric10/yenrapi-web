@@ -32,10 +32,10 @@ function SudahTayang({ play }: { play: string }) {
         iPhone perlu iOS 15.5 atau lebih baru. Versi iPhone tersedia di App
         Store Jepang dan Indonesia.
       </p>
-      <p>
+      <p style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
         <a className="btn btn-accent" href={play} rel="noopener">
           Buka di Google Play
-        </a>{" "}
+        </a>
         <a className="btn btn-accent" href={situs.appStore} rel="noopener">
           Buka di App Store
         </a>

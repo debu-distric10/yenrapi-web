@@ -56,10 +56,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <span>{situs.nama}</span>
             </Link>
             <MenuAtas />
-            <Link
-              className="top-coba"
-              href={situs.playStore ?? "/coba"}
-            >
+            {/* Selalu ke /coba: di sana ada tombol Google Play dan App Store,
+                supaya pengguna iPhone tidak diarahkan ke Play Store. */}
+            <Link className="top-coba" href="/coba">
               {situs.playStore ? "Pasang app" : "Coba app"}
             </Link>
           </div>
