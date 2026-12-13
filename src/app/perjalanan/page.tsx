@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  diIPhone,
   labelPerubahan,
   labelStatus,
   rencana,
@@ -70,6 +71,7 @@ export default function PerjalananPage() {
             v{v.versi}
           </a>
         ))}
+        <a href="#iphone">Di iPhone</a>
         <a href="#rencana">Rencana</a>
       </nav>
 
@@ -122,6 +124,26 @@ export default function PerjalananPage() {
             ))}
         </article>
       ))}
+
+      <section id="iphone" className={styles.rencana}>
+        <h2>YenRapi di iPhone</h2>
+        <p className="muted">
+          Versi iPhone menyusul Android. Ini perjalanannya sejauh ini.
+        </p>
+        <div className={styles.lajurKartu}>
+          <h3>Dari awal sampai sekarang</h3>
+          <ul>
+            {diIPhone.map((d) => (
+              <li key={d.judul}>
+                <strong>{d.judul}</strong>
+                <span>
+                  {d.waktu} · {d.isi}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section id="rencana" className={styles.rencana}>
         <h2>Rencana ke depan</h2>

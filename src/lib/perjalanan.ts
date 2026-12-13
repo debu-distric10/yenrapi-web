@@ -68,6 +68,48 @@ const rilisPublik = "Tayang di Google Play, November 2026";
 
 export const versi: Versi[] = [
   {
+    versi: "2.3.0",
+    nama: "Cadangan Google Drive",
+    status: "rilis",
+    waktu: "Google Play dan App Store, Desember 2026",
+    judul: "HP rusak atau hilang, datamu masih bisa kembali",
+    ringkasan:
+      "Cadangan ke Google Drive milikmu sendiri, terkunci dengan password yang hanya kamu tahu. Fitur ini pilihan dan mati sejak awal. Tabel pajak gaji dan bonus untuk 2027 juga sudah masuk.",
+    sorotan: ["Cadangan Google Drive", "Pajak 令和9年分", "Beberapa perbaikan"],
+    perubahan: [
+      { jenis: "baru", teks: "Cadangan terenkripsi ke folder tersembunyi di Google Drive-mu. Kami tidak bisa membukanya, dan 3 cadangan terbaru disimpan." },
+      { jenis: "baru", teks: "Tabel pajak 令和9年分 untuk gaji dan bonus yang dibayar mulai Januari 2027." },
+      { jenis: "perbaikan", teks: "Cicilan terakhir, bayar melebihi sisa utang, ambil dari target, tagihan baru, dan kata \"diterima\" di pengingat piutang." },
+    ],
+  },
+  {
+    versi: "2.2.1",
+    nama: "Perbaikan isi saldo",
+    status: "rilis",
+    waktu: "App Store (iPhone), Desember 2026",
+    judul: "Mengisi saldo awal lebih lancar",
+    ringkasan: "Pembaruan kecil untuk iPhone.",
+    perubahan: [
+      { jenis: "perbaikan", teks: "Di \"Uangmu ada di mana?\", kolom saldo rekening yang baru dicentang langsung siap diisi." },
+      { jenis: "perbaikan", teks: "Rekening, e-money, atau dompet lain bisa ditambah langsung dari kelompoknya." },
+    ],
+  },
+  {
+    versi: "2.2.0",
+    nama: "Dua mata uang & banyak profil",
+    status: "rilis",
+    waktu: "Google Play November 2026, App Store (iPhone) 1 Desember 2026",
+    judul: "Belanja Rupiah ikut terhitung, dan YenRapi hadir di iPhone",
+    ringkasan:
+      "Belanja dari rekening Rupiah sekarang masuk ringkasan bulanan, statistik, anggaran, dan laporan, dihitung ke yen dari kurs kirimanmu. Satu HP juga bisa dipakai untuk sampai 5 profil.",
+    sorotan: ["Rilis pertama di iPhone", "Ringkasan ¥ dan Rp", "Sampai 5 profil"],
+    perubahan: [
+      { jenis: "baru", teks: "Belanja Rupiah ikut ringkasan, statistik, anggaran, dan ekspor PDF/Excel. Angka bulan lama yang punya belanja Rupiah bisa naik." },
+      { jenis: "baru", teks: "Banyak profil di satu HP, masing-masing datanya terpisah, dengan PIN bila perlu." },
+      { jenis: "baru", teks: "Satu file backup bisa memuat beberapa profil. Backup lama tetap bisa dibuka." },
+    ],
+  },
+  {
     versi: "2.0.0",
     nama: "Wajah baru",
     status: "rilis",
@@ -495,21 +537,49 @@ export const versi: Versi[] = [
   },
 ];
 
+/** Progres khusus iPhone, terbaru lebih dulu. */
+export const diIPhone: { waktu: string; judul: string; isi: string }[] = [
+  {
+    waktu: "Sekarang",
+    judul: "Desain baru diuji di iPhone",
+    isi: "Sudah dicoba di iPhone SE dan dirapikan untuk layar kecil. Belum tayang di App Store.",
+  },
+  {
+    waktu: "13 Desember 2026",
+    judul: "Versi 2.3.0 tayang",
+    isi: "Cadangan Google Drive dan tabel pajak 2027.",
+  },
+  {
+    waktu: "Desember 2026",
+    judul: "Versi 2.2.1 tayang",
+    isi: "Perbaikan saat mengisi saldo awal.",
+  },
+  {
+    waktu: "1 Desember 2026",
+    judul: "YenRapi hadir di App Store",
+    isi: "Versi 2.2.0, rilis pertama untuk iPhone, di Jepang dan Indonesia.",
+  },
+  {
+    waktu: "November 2026",
+    judul: "Mulai dibuat untuk iPhone",
+    isi: "Disiapkan dan diuji di iPhone lewat TestFlight.",
+  },
+];
+
 /** Rencana tanpa tanggal; urutan dan isi bisa berubah. */
 export const rencana: LajurRencana[] = [
   {
     ikon: "🔨",
     judul: "Sedang dikerjakan",
     item: [
-      { judul: "Kamera foto slip", isi: "Bingkai di dalam kamera supaya seluruh tabel slip masuk dan angkanya terbaca lengkap." },
+      { judul: "Desain baru", isi: "Beranda \"sisa uang sampai gajian\", tombol + di menu bawah, dan catat cepat dengan keypad besar." },
     ],
   },
   {
     ikon: "⏭️",
     judul: "Berikutnya",
     item: [
-      { judul: "Banyak profil", isi: "Satu HP untuk beberapa catatan terpisah." },
-      { judul: "Backup versi baru", isi: "Pindah HP dan memulihkan data jadi lebih mudah." },
+      { judul: "Foto struk belanja", isi: "Foto struk konbini atau supermarket, total dan tanggalnya terisi untuk kamu cek." },
     ],
   },
 ];
