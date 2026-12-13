@@ -55,6 +55,7 @@ function Galeri({ kelompok, folder }: { kelompok: Kelompok; folder: string }) {
 }
 
 export default function PerjalananPage() {
+  const terbaru = versi.find((v) => v.status === "rilis");
   return (
     <div className="wrap page">
       <header className={styles.head}>
@@ -75,17 +76,17 @@ export default function PerjalananPage() {
         <a href="#rencana">Rencana</a>
       </nav>
 
-      {versi.map((v, i) => (
+      {versi.map((v) => (
         <article
           key={v.versi}
           id={idVersi(v.versi)}
           className={styles.versi}
         >
           <header
-            className={`${styles.kartuVersi} ${i === 0 ? styles.terbaru : ""}`}
+            className={`${styles.kartuVersi} ${v === terbaru ? styles.terbaru : ""}`}
           >
             <div className={styles.label}>
-              {i === 0 && <span className={styles.badgeTerbaru}>Terbaru</span>}
+              {v === terbaru && <span className={styles.badgeTerbaru}>Terbaru</span>}
               <span className={`${styles.badge} ${styles[v.status]}`}>
                 {labelStatus[v.status]}
               </span>

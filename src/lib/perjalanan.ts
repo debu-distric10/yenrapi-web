@@ -68,6 +68,42 @@ const rilisPublik = "Tayang di Google Play, November 2026";
 
 export const versi: Versi[] = [
   {
+    versi: "2.4.0",
+    nama: "Desain baru",
+    status: "segera",
+    waktu: "Sedang diuji, belum tayang",
+    judul: "Lebih cepat dicatat, lebih jelas dibaca",
+    ringkasan:
+      "Beranda langsung menjawab sisa uang sampai gajian, mencatat cukup lewat keypad besar, dan menu bawah dibuat lebih sederhana. Data lamamu tetap ada.",
+    sorotan: ["Sisa sampai gajian", "Catat cepat", "Menu bawah baru"],
+    folder: "2.4.0",
+    kelompok: [
+      {
+        ikon: "🔄",
+        judul: "Sebelum dan sesudah",
+        ringkasan: "Geser untuk membandingkan tampilan sekarang dengan desain baru.",
+        layar: [
+          { gambar: "beranda-lama.webp", judul: "Beranda sekarang", keterangan: "Total saldo dan tombol Keluar, Masuk, Scan slip, Kirim." },
+          { gambar: "beranda-baru.webp", judul: "Beranda baru", keterangan: "Sisa sampai gajian dan jatah per hari ada di depan." },
+          { gambar: "catat-lama.webp", judul: "Catat sekarang", keterangan: "Formulir dengan keyboard HP." },
+          { gambar: "catat-baru.webp", judul: "Catat cepat baru", keterangan: "Keypad besar, kategori dan ulangi cepat di satu layar." },
+          { gambar: "kirim-lama.webp", judul: "Kiriman sekarang", keterangan: "Formulir panjang yang perlu digulir." },
+          { gambar: "kirim-baru.webp", judul: "Kiriman baru", keterangan: "Nominal, biaya, dan kurs langsung terlihat." },
+        ],
+      },
+      {
+        ikon: "✨",
+        judul: "Halaman yang dirapikan",
+        ringkasan: "Keuangan, Target, dan menu Lainnya.",
+        layar: [
+          { gambar: "keuangan.webp", judul: "Keuangan", keterangan: "Masuk, keluar, dan sisa bulan ini di atas." },
+          { gambar: "target.webp", judul: "Target", keterangan: "Ringkasan terkumpul dan Rencana Pulang." },
+          { gambar: "lainnya.webp", judul: "Lainnya", keterangan: "Kalkulator, dokumen, dan pengaturan di satu tempat." },
+        ],
+      },
+    ],
+  },
+  {
     versi: "2.3.0",
     nama: "Cadangan Google Drive",
     status: "rilis",
@@ -80,6 +116,17 @@ export const versi: Versi[] = [
       { jenis: "baru", teks: "Cadangan terenkripsi ke folder tersembunyi di Google Drive-mu. Kami tidak bisa membukanya, dan 3 cadangan terbaru disimpan." },
       { jenis: "baru", teks: "Tabel pajak 令和9年分 untuk gaji dan bonus yang dibayar mulai Januari 2027." },
       { jenis: "perbaikan", teks: "Cicilan terakhir, bayar melebihi sisa utang, ambil dari target, tagihan baru, dan kata \"diterima\" di pengingat piutang." },
+    ],
+    folder: "2.3.0",
+    kelompok: [
+      {
+        ikon: "☁️",
+        judul: "Cadangan Google Drive",
+        ringkasan: "Nyalakan sekali, cadangan jalan sendiri saat ada data baru.",
+        layar: [
+          { gambar: "cadangan-drive.webp", judul: "Backup & pulihkan", keterangan: "File backup atau Google Drive, keduanya terkunci password." },
+        ],
+      },
     ],
   },
   {
@@ -107,6 +154,19 @@ export const versi: Versi[] = [
       { jenis: "baru", teks: "Belanja Rupiah ikut ringkasan, statistik, anggaran, dan ekspor PDF/Excel. Angka bulan lama yang punya belanja Rupiah bisa naik." },
       { jenis: "baru", teks: "Banyak profil di satu HP, masing-masing datanya terpisah, dengan PIN bila perlu." },
       { jenis: "baru", teks: "Satu file backup bisa memuat beberapa profil. Backup lama tetap bisa dibuka." },
+    ],
+    folder: "2.2.0",
+    kelompok: [
+      {
+        ikon: "💱",
+        judul: "Dua mata uang & profil",
+        ringkasan: "Yen dan Rupiah dalam satu ringkasan, dan catatan terpisah per profil.",
+        layar: [
+          { gambar: "beranda.webp", judul: "Beranda", keterangan: "Total yen, rekening Rupiah, dan perkiraan gabungan." },
+          { gambar: "statistik.webp", judul: "Statistik", keterangan: "Belanja Rupiah ikut terhitung dalam yen." },
+          { gambar: "profil.webp", judul: "Profil", keterangan: "Sampai 5 profil di satu HP." },
+        ],
+      },
     ],
   },
   {
@@ -568,13 +628,6 @@ export const diIPhone: { waktu: string; judul: string; isi: string }[] = [
 
 /** Rencana tanpa tanggal; urutan dan isi bisa berubah. */
 export const rencana: LajurRencana[] = [
-  {
-    ikon: "🔨",
-    judul: "Sedang dikerjakan",
-    item: [
-      { judul: "Desain baru", isi: "Beranda \"sisa uang sampai gajian\", tombol + di menu bawah, dan catat cepat dengan keypad besar." },
-    ],
-  },
   {
     ikon: "⏭️",
     judul: "Berikutnya",
