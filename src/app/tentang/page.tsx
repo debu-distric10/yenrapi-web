@@ -59,8 +59,10 @@ export default function TentangPage() {
           <ul>
             <li>
               Aplikasi memakai internet untuk <strong>mengambil kurs</strong> ¥ → Rp, tanpa membawa
-              data keuanganmu, dan itu bisa dimatikan di Pengaturan → Kurs otomatis. Pembaca teks Google
-              ML Kit di dalamnya juga dapat mengirim data teknis pemakaian ke Google.
+              data keuanganmu, dan itu bisa dimatikan di Pengaturan → Kurs otomatis. Kalau kamu menyalakan
+              cadangan Google Drive (mati secara bawaan), file cadangan yang sudah dikunci password
+              dikirim ke Drive milikmu. Pembaca teks Google ML Kit di dalamnya juga dapat mengirim data
+              teknis pemakaian ke Google.
             </li>
             <li>
               Semua hitungan kalkulator dilakukan di HP (atau di browser untuk versi website),

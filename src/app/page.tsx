@@ -200,7 +200,7 @@ export default function BerandaPage() {
           </li>
           <li>
             <Ikon nama="centang" ukuran={18} tebal={2.6} />
-            Internet untuk kurs ¥ → Rp (bisa dimatikan) dan data teknis pembaca teks Google.
+            Internet untuk kurs ¥ → Rp (bisa dimatikan), cadangan terkunci ke Google Drive (opsional), dan data teknis pembaca teks Google.
           </li>
           <li>
             <Ikon nama="centang" ukuran={18} tebal={2.6} />
