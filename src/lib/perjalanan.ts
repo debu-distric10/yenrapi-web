@@ -512,7 +512,7 @@ export const versi: Versi[] = [
     waktu: "Uji tertutup sejak 23 Oktober 2026",
     judul: "Kerja jauh dari rumah, catatannya rapi di satu aplikasi",
     ringkasan:
-      "Pencatatan keuangan lengkap untuk pekerja Indonesia di Jepang. Gratis, tanpa iklan, tanpa akun, dan tanpa internet.",
+      "Pencatatan keuangan lengkap untuk pekerja Indonesia di Jepang. Gratis, tanpa iklan, dan tanpa internet.",
     sorotan: ["9 modul keuangan", "7 kalkulator", "43 istilah Jepang", "0 iklan"],
     folder: "1.0.0",
     kelompok: [

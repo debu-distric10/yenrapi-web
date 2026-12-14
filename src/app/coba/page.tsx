@@ -6,7 +6,7 @@ export const metadata: Metadata = situs.playStore
   ? {
       title: "Pasang YenRapi",
       description:
-        "YenRapi sudah ada di Google Play dan App Store. Gratis, tanpa akun, dan datanya tersimpan di HP sendiri.",
+        "YenRapi sudah ada di Google Play dan App Store. Gratis, dan datanya tersimpan di HP sendiri.",
     }
   : {
       title: "Coba YenRapi duluan",
@@ -26,7 +26,7 @@ function SudahTayang({ play }: { play: string }) {
       <p>
         Alhamdulillah, sekarang YenRapi bisa dipasang langsung dari{" "}
         <strong>Play Store</strong> (Android) dan <strong>App Store</strong>{" "}
-        (iPhone). Gratis, tanpa akun, dan catatanmu tersimpan di HP sendiri.
+        (iPhone). Gratis, dan catatanmu tersimpan di HP sendiri.
       </p>
       <p className="muted">
         iPhone perlu iOS 15.5 atau lebih baru. Versi iPhone tersedia di App

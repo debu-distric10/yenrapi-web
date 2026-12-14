@@ -11,7 +11,6 @@ const layar = (file: string) => aset(`/perjalanan/1.0.0/${file}`);
 const janji: { ikon: NamaIkon; teks: string }[] = [
   { ikon: "hadiah", teks: "Gratis" },
   { ikon: "tanpaIklan", teks: "Tanpa iklan" },
-  { ikon: "tanpaAkun", teks: "Tanpa akun" },
   { ikon: "kunci", teks: "Data di HP" },
 ];
 
@@ -204,7 +203,7 @@ export default function BerandaPage() {
           </li>
           <li>
             <Ikon nama="centang" ukuran={18} tebal={2.6} />
-            Tanpa akun, tanpa iklan, tanpa pelacakan.
+            Tanpa iklan, tanpa pelacakan.
           </li>
           <li>
             <Ikon nama="centang" ukuran={18} tebal={2.6} />
