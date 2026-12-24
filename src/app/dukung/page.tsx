@@ -17,8 +17,8 @@ export default function DukungPage() {
       <p>
         YenRapi dibuat oleh satu orang pekerja Indonesia di Jepang, untuk teman
         senasib. Aplikasinya <strong>gratis</strong>, <strong>tanpa iklan</strong>,
-        dan <strong>tidak menjual data</strong> — datamu bahkan tidak pernah
-        keluar dari HP.
+        dan <strong>tidak menjual data</strong> — datamu disimpan di HP, dan
+        hanya dicadangkan ke Google Drive-mu sendiri kalau kamu menyalakannya.
       </p>
       <p>
         Kalau YenRapi membantumu mengatur gaji, kiriman, atau tabungan, kamu bisa
