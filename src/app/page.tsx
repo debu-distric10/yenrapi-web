@@ -60,7 +60,7 @@ const fitur = [
   },
   {
     judul: "Dokumen penting",
-    isi: "在留カード dan paspor terenkripsi, diingatkan sebelum habis.",
+    isi: "Zairyu card dan paspor terenkripsi, diingatkan sebelum habis.",
     gambar: "dokumen.webp",
     alt: "Daftar dokumen penting",
   },
@@ -190,7 +190,7 @@ export default function BerandaPage() {
           <span>
             <Ikon nama="perisai" ukuran={22} />
           </span>
-          <h2>Datamu hanya di HP-mu</h2>
+          <h2>Datamu disimpan di HP-mu</h2>
         </div>
         <ul>
           <li>

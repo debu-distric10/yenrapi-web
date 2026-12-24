@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   description:
     "Aplikasi keuangan gratis untuk orang Indonesia di Jepang: slip gaji, " +
     "kiriman ke Indonesia, tabungan Yen & Rupiah, kalkulator gaji & pajak. " +
-    "Data terenkripsi, hanya di HP.",
+    "Data terenkripsi di HP-mu, tanpa iklan.",
 };
 
 export const viewport: Viewport = {
