@@ -8,7 +8,7 @@
  * bilangan bulat.
  */
 export const aturan2026 = {
-  label: "Aturan resmi 2026 (diriset 20 Oktober 2026)",
+  label: "Tarif asuransi resmi 2026 (diriset 20 Oktober 2026)",
 
   // Lembur (割増賃金) — 厚生労働省, persen minimum menurut hukum.
   overtimePercent: 25,

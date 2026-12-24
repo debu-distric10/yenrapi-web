@@ -5,6 +5,9 @@ import {
   calculateBonus,
   calculateLumpSum,
   calculateResidentTax,
+  residentDependentIncomeLimit,
+  residentIncomeYears,
+  residentMinimumSalaryDeduction,
   estimateIdr,
   estimateYen,
   nationalPensionLumpSum,
@@ -213,7 +216,10 @@ export function KalkulatorNenkin() {
 // 住民税
 // =============================================================================
 
+const ribuan = new Intl.NumberFormat("id-ID");
+
 export function KalkulatorPajakPenduduk() {
+  const [tahun, setTahun] = useState<number>(2026);
   const [gaji, setGaji] = useState("");
   const [iuran, setIuran] = useState("");
   const [pasangan, setPasangan] = useState(false);
@@ -224,6 +230,7 @@ export function KalkulatorPajakPenduduk() {
   const r =
     salary > 0
       ? calculateResidentTax({
+          incomeYear: tahun,
           lastYearSalary: salary,
           lastYearSocialInsurance: bacaAngka(iuran) ?? 0,
           hasSpouse: pasangan,
@@ -235,21 +242,30 @@ export function KalkulatorPajakPenduduk() {
   return (
     <div className="stack">
       <div className={styles.form}>
+        <Pilihan
+          label="Gaji tahun"
+          value={tahun}
+          options={residentIncomeYears.map((t) => ({
+            value: t as number,
+            label: String(t),
+          }))}
+          onChange={setTahun}
+        />
         <BidangYen
-          label="Total gaji tahun lalu (Jan–Des)"
+          label={`Total gaji ${tahun} (Jan–Des)`}
           value={gaji}
           onChange={setGaji}
           helper="Lihat 源泉徴収票: 支払金額"
         />
         <BidangYen
-          label="Total iuran asuransi tahun lalu"
+          label={`Total iuran asuransi ${tahun}`}
           value={iuran}
           onChange={setIuran}
           helper="源泉徴収票: 社会保険料等の金額"
         />
         <Saklar
           label="Menanggung pasangan"
-          helper="Penghasilan pasangan ≤ ¥580.000 setahun"
+          helper={`Penghasilan pasangan ≤ ¥${ribuan.format(residentDependentIncomeLimit(tahun))} setahun`}
           checked={pasangan}
           onChange={setPasangan}
         />
@@ -265,7 +281,7 @@ export function KalkulatorPajakPenduduk() {
         />
       </div>
       <KartuHasil>
-        <h2>住民税 (令和8年度)</h2>
+        <h2>住民税 dari gaji {tahun}</h2>
         {r ? (
           <>
             <Baris label="給与所得" nilai={r.income} />
@@ -275,15 +291,19 @@ export function KalkulatorPajakPenduduk() {
             <Baris label="均等割 + 森林環境税" nilai={r.perCapita} />
             <Garis />
             <Baris label="Setahun" nilai={r.annual} tebal />
-            <Baris label="≈ per bulan (Juni–Mei)" nilai={r.monthly} tebal />
+            <Baris
+              label={`≈ per bulan (Juni ${tahun + 1}–Mei ${tahun + 2})`}
+              nilai={r.monthly}
+              tebal
+            />
           </>
         ) : (
-          <p className={styles.empty}>Isi total gaji tahun lalu.</p>
+          <p className={styles.empty}>Isi total gaji {tahun}.</p>
         )}
         <CatatanPerkiraan
           butir={[
-            "Sumber: 総務省 個人住民税; 堺市 dan 鹿児島市 (令和8年度). Tarif 10%, 基礎控除 ¥430.000, 給与所得控除 minimal ¥650.000.",
-            "住民税 tahun ini dihitung dari penghasilan tahun lalu dan ditagih kota tempat tinggal pada 1 Januari. Tahun pertama di Jepang biasanya belum ada 住民税.",
+            `Sumber: 総務省 個人住民税; ${tahun <= 2025 ? "堺市 dan 鹿児島市 (令和8年度)" : "東京都主税局, 文京区, dan 船橋市 (令和9年度)"}. Tarif 10%, 基礎控除 ¥430.000, 給与所得控除 minimal ¥${ribuan.format(residentMinimumSalaryDeduction(tahun))}.`,
+            "住民税 dihitung dari penghasilan tahun sebelumnya dan ditagih kota tempat tinggal pada 1 Januari. Tahun pertama di Jepang biasanya belum ada 住民税.",
             "Batas bebas pajak memakai standar kota besar; kota lain bisa sedikit berbeda.",
             "Belum termasuk ふるさと納税, iDeCo, potongan biaya medis, dan tanggungan di luar negeri tanpa dokumen.",
           ]}

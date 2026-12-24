@@ -8,7 +8,11 @@ import { afterEach, describe, expect, it } from "vitest";
 import { calculateDeductions, bulanKe } from "@/lib/kalkulator/hitung";
 import { formatYen } from "./Bidang";
 import { KalkulatorGaji } from "./KalkulatorGaji";
-import { KalkulatorKurs, KalkulatorNenkin } from "./KalkulatorLain";
+import {
+  KalkulatorKurs,
+  KalkulatorNenkin,
+  KalkulatorPajakPenduduk,
+} from "./KalkulatorLain";
 
 afterEach(cleanup);
 
@@ -63,6 +67,29 @@ describe("Kurs", () => {
       "5,362,500",
     );
     expect(screen.getByText(/Rp5\.362\.500 diterima/)).toBeTruthy();
+  });
+});
+
+describe("Pajak penduduk", () => {
+  it("aturannya mengikuti tahun gaji yang dipilih", async () => {
+    const user = userEvent.setup();
+    render(<KalkulatorPajakPenduduk />);
+    await user.type(
+      screen.getByLabelText("Total gaji 2026 (Jan–Des)"),
+      "2000000",
+    );
+    await user.type(
+      screen.getByLabelText("Total iuran asuransi 2026"),
+      "300000",
+    );
+    expect(barisHasil("Setahun")).toBe("¥55,500");
+    expect(screen.getByText(/≤ ¥620\.000/)).toBeTruthy();
+    expect(screen.getByText("≈ per bulan (Juni 2027–Mei 2028)")).toBeTruthy();
+
+    await user.selectOptions(screen.getByLabelText("Gaji tahun"), "2025");
+    expect(screen.getByLabelText("Total gaji 2025 (Jan–Des)")).toBeTruthy();
+    expect(barisHasil("Setahun")).toBe("¥61,500");
+    expect(screen.getByText(/≤ ¥580\.000/)).toBeTruthy();
   });
 });
 

@@ -1,6 +1,6 @@
 {
  "note": "Dibuat oleh YenRapi/tool/export_calculator_cases.dart. Jangan diubah manual.",
- "rulesLabel": "Aturan resmi 2026 (diriset 20 Oktober 2026)",
+ "rulesLabel": "Tarif asuransi resmi 2026 (diriset 20 Oktober 2026)",
  "overtime": [
   {
    "input": {
@@ -19989,6 +19989,7 @@
  "residentTax": [
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 0,
     "lastYearSocialInsurance": 0,
     "hasSpouse": false,
@@ -20007,6 +20008,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 650999,
     "lastYearSocialInsurance": 95242,
     "hasSpouse": false,
@@ -20025,6 +20027,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 651000,
     "lastYearSocialInsurance": 64339,
     "hasSpouse": false,
@@ -20033,7 +20036,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1000,
+    "income": 0,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20043,6 +20046,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1899999,
     "lastYearSocialInsurance": 19476,
     "hasSpouse": false,
@@ -20061,6 +20065,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 1900000,
     "lastYearSocialInsurance": 126985,
     "hasSpouse": false,
@@ -20069,8 +20074,8 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1250000,
-    "taxableIncome": 33000,
+    "income": 1160000,
+    "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
     "annual": 0,
@@ -20079,6 +20084,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3599999,
     "lastYearSocialInsurance": 309609,
     "hasSpouse": false,
@@ -20097,6 +20103,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3600000,
     "lastYearSocialInsurance": 75826,
     "hasSpouse": true,
@@ -20115,6 +20122,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6599999,
     "lastYearSocialInsurance": 1039140,
     "hasSpouse": true,
@@ -20133,6 +20141,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 6600000,
     "lastYearSocialInsurance": 752741,
     "hasSpouse": false,
@@ -20151,6 +20160,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8499999,
     "lastYearSocialInsurance": 787939,
     "hasSpouse": false,
@@ -20169,6 +20179,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8500000,
     "lastYearSocialInsurance": 926016,
     "hasSpouse": false,
@@ -20187,6 +20198,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1000000,
     "lastYearSocialInsurance": 32896,
     "hasSpouse": false,
@@ -20195,7 +20207,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 350000,
+    "income": 260000,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20205,6 +20217,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1500000,
     "lastYearSocialInsurance": 225958,
     "hasSpouse": false,
@@ -20223,6 +20236,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2000000,
     "lastYearSocialInsurance": 264266,
     "hasSpouse": false,
@@ -20231,16 +20245,17 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1320000,
-    "taxableIncome": 625000,
-    "incomeLevy": 60000,
+    "income": 1260000,
+    "taxableIncome": 565000,
+    "incomeLevy": 54000,
     "perCapita": 5000,
-    "annual": 65000,
-    "monthly": 5416
+    "annual": 59000,
+    "monthly": 4916
    }
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2500000,
     "lastYearSocialInsurance": 117179,
     "hasSpouse": false,
@@ -20259,6 +20274,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3000000,
     "lastYearSocialInsurance": 205450,
     "hasSpouse": true,
@@ -20277,6 +20293,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4000000,
     "lastYearSocialInsurance": 286226,
     "hasSpouse": false,
@@ -20295,6 +20312,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 5000000,
     "lastYearSocialInsurance": 780491,
     "hasSpouse": false,
@@ -20313,6 +20331,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7000000,
     "lastYearSocialInsurance": 598553,
     "hasSpouse": false,
@@ -20331,6 +20350,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 9000000,
     "lastYearSocialInsurance": 37776,
     "hasSpouse": true,
@@ -20349,6 +20369,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4646125,
     "lastYearSocialInsurance": 290603,
     "hasSpouse": false,
@@ -20367,6 +20388,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1747368,
     "lastYearSocialInsurance": 167897,
     "hasSpouse": false,
@@ -20385,6 +20407,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6263508,
     "lastYearSocialInsurance": 251373,
     "hasSpouse": false,
@@ -20403,6 +20426,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7013873,
     "lastYearSocialInsurance": 792805,
     "hasSpouse": false,
@@ -20421,6 +20445,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3565401,
     "lastYearSocialInsurance": 130302,
     "hasSpouse": false,
@@ -20439,6 +20464,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 7788405,
     "lastYearSocialInsurance": 953605,
     "hasSpouse": true,
@@ -20457,6 +20483,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3195499,
     "lastYearSocialInsurance": 391809,
     "hasSpouse": false,
@@ -20475,6 +20502,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4455734,
     "lastYearSocialInsurance": 317541,
     "hasSpouse": false,
@@ -20493,6 +20521,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6650868,
     "lastYearSocialInsurance": 817966,
     "hasSpouse": false,
@@ -20511,6 +20540,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1365532,
     "lastYearSocialInsurance": 103052,
     "hasSpouse": false,
@@ -20519,7 +20549,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 715532,
+    "income": 625532,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20529,6 +20559,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 5947161,
     "lastYearSocialInsurance": 18784,
     "hasSpouse": false,
@@ -20547,6 +20578,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 7380749,
     "lastYearSocialInsurance": 398795,
     "hasSpouse": false,
@@ -20565,6 +20597,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4004323,
     "lastYearSocialInsurance": 66951,
     "hasSpouse": true,
@@ -20583,6 +20616,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7557739,
     "lastYearSocialInsurance": 954739,
     "hasSpouse": true,
@@ -20601,6 +20635,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 749907,
     "lastYearSocialInsurance": 80691,
     "hasSpouse": false,
@@ -20609,7 +20644,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 99907,
+    "income": 9907,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20619,6 +20654,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3410993,
     "lastYearSocialInsurance": 381035,
     "hasSpouse": false,
@@ -20637,6 +20673,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8719403,
     "lastYearSocialInsurance": 1172338,
     "hasSpouse": false,
@@ -20655,6 +20692,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4332274,
     "lastYearSocialInsurance": 66350,
     "hasSpouse": false,
@@ -20673,6 +20711,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7062626,
     "lastYearSocialInsurance": 392646,
     "hasSpouse": false,
@@ -20691,6 +20730,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1422750,
     "lastYearSocialInsurance": 178717,
     "hasSpouse": false,
@@ -20709,6 +20749,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2736286,
     "lastYearSocialInsurance": 386985,
     "hasSpouse": true,
@@ -20727,6 +20768,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 758656,
     "lastYearSocialInsurance": 106654,
     "hasSpouse": false,
@@ -20735,7 +20777,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 108656,
+    "income": 18656,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20745,6 +20787,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6583680,
     "lastYearSocialInsurance": 622804,
     "hasSpouse": false,
@@ -20763,6 +20806,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8997378,
     "lastYearSocialInsurance": 1214457,
     "hasSpouse": false,
@@ -20781,6 +20825,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1556959,
     "lastYearSocialInsurance": 83328,
     "hasSpouse": false,
@@ -20789,7 +20834,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 906959,
+    "income": 816959,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20799,6 +20844,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3143940,
     "lastYearSocialInsurance": 15429,
     "hasSpouse": false,
@@ -20817,6 +20863,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4107631,
     "lastYearSocialInsurance": 271367,
     "hasSpouse": true,
@@ -20835,6 +20882,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 8881625,
     "lastYearSocialInsurance": 194424,
     "hasSpouse": false,
@@ -20853,6 +20901,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4432727,
     "lastYearSocialInsurance": 521766,
     "hasSpouse": false,
@@ -20871,6 +20920,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4128158,
     "lastYearSocialInsurance": 335841,
     "hasSpouse": true,
@@ -20889,6 +20939,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 5606011,
     "lastYearSocialInsurance": 792831,
     "hasSpouse": false,
@@ -20907,6 +20958,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 2360489,
     "lastYearSocialInsurance": 190729,
     "hasSpouse": false,
@@ -20925,6 +20977,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 7627110,
     "lastYearSocialInsurance": 678195,
     "hasSpouse": false,
@@ -20943,6 +20996,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1281976,
     "lastYearSocialInsurance": 32565,
     "hasSpouse": true,
@@ -20951,7 +21005,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 631976,
+    "income": 541976,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -20961,6 +21015,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7047549,
     "lastYearSocialInsurance": 407720,
     "hasSpouse": false,
@@ -20979,6 +21034,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 408642,
     "lastYearSocialInsurance": 9635,
     "hasSpouse": false,
@@ -20997,6 +21053,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7778420,
     "lastYearSocialInsurance": 753672,
     "hasSpouse": false,
@@ -21015,6 +21072,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6155330,
     "lastYearSocialInsurance": 676315,
     "hasSpouse": false,
@@ -21033,6 +21091,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2276000,
     "lastYearSocialInsurance": 282335,
     "hasSpouse": false,
@@ -21051,6 +21110,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 526666,
     "lastYearSocialInsurance": 72019,
     "hasSpouse": false,
@@ -21069,6 +21129,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 533718,
     "lastYearSocialInsurance": 61428,
     "hasSpouse": true,
@@ -21087,6 +21148,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 3364837,
     "lastYearSocialInsurance": 131808,
     "hasSpouse": false,
@@ -21105,6 +21167,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4806596,
     "lastYearSocialInsurance": 457778,
     "hasSpouse": false,
@@ -21123,6 +21186,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 717945,
     "lastYearSocialInsurance": 28918,
     "hasSpouse": true,
@@ -21141,6 +21205,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 7971783,
     "lastYearSocialInsurance": 418700,
     "hasSpouse": false,
@@ -21159,6 +21224,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2899835,
     "lastYearSocialInsurance": 82138,
     "hasSpouse": false,
@@ -21177,6 +21243,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1652717,
     "lastYearSocialInsurance": 194148,
     "hasSpouse": false,
@@ -21195,6 +21262,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6137986,
     "lastYearSocialInsurance": 806034,
     "hasSpouse": true,
@@ -21213,6 +21281,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2616717,
     "lastYearSocialInsurance": 266925,
     "hasSpouse": false,
@@ -21231,6 +21300,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 2683044,
     "lastYearSocialInsurance": 28233,
     "hasSpouse": false,
@@ -21249,6 +21319,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 3897153,
     "lastYearSocialInsurance": 468190,
     "hasSpouse": false,
@@ -21267,6 +21338,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2104005,
     "lastYearSocialInsurance": 28925,
     "hasSpouse": false,
@@ -21275,16 +21347,17 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1392800,
-    "taxableIncome": 603000,
-    "incomeLevy": 55300,
+    "income": 1364005,
+    "taxableIncome": 575000,
+    "incomeLevy": 52500,
     "perCapita": 5000,
-    "annual": 60300,
-    "monthly": 5025
+    "annual": 57500,
+    "monthly": 4791
    }
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6948626,
     "lastYearSocialInsurance": 1017014,
     "hasSpouse": false,
@@ -21303,6 +21376,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6726307,
     "lastYearSocialInsurance": 289635,
     "hasSpouse": false,
@@ -21321,6 +21395,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 6874701,
     "lastYearSocialInsurance": 137285,
     "hasSpouse": false,
@@ -21339,6 +21414,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3220655,
     "lastYearSocialInsurance": 422328,
     "hasSpouse": false,
@@ -21357,6 +21433,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4227543,
     "lastYearSocialInsurance": 148715,
     "hasSpouse": false,
@@ -21375,6 +21452,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3782910,
     "lastYearSocialInsurance": 57007,
     "hasSpouse": false,
@@ -21393,6 +21471,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4603803,
     "lastYearSocialInsurance": 568712,
     "hasSpouse": false,
@@ -21411,6 +21490,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 5026909,
     "lastYearSocialInsurance": 364304,
     "hasSpouse": false,
@@ -21429,6 +21509,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3613682,
     "lastYearSocialInsurance": 407030,
     "hasSpouse": false,
@@ -21447,6 +21528,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1098708,
     "lastYearSocialInsurance": 38871,
     "hasSpouse": false,
@@ -21465,6 +21547,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8803635,
     "lastYearSocialInsurance": 340061,
     "hasSpouse": false,
@@ -21483,6 +21566,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 5956894,
     "lastYearSocialInsurance": 748800,
     "hasSpouse": true,
@@ -21501,6 +21585,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3594277,
     "lastYearSocialInsurance": 496288,
     "hasSpouse": false,
@@ -21519,6 +21604,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4463124,
     "lastYearSocialInsurance": 708302,
     "hasSpouse": false,
@@ -21537,6 +21623,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 589505,
     "lastYearSocialInsurance": 22054,
     "hasSpouse": false,
@@ -21555,6 +21642,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3389021,
     "lastYearSocialInsurance": 511413,
     "hasSpouse": false,
@@ -21573,6 +21661,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8536334,
     "lastYearSocialInsurance": 206843,
     "hasSpouse": false,
@@ -21591,6 +21680,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 6014473,
     "lastYearSocialInsurance": 191903,
     "hasSpouse": false,
@@ -21609,6 +21699,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 296489,
     "lastYearSocialInsurance": 42067,
     "hasSpouse": false,
@@ -21627,6 +21718,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 995422,
     "lastYearSocialInsurance": 81427,
     "hasSpouse": false,
@@ -21635,7 +21727,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 345422,
+    "income": 255422,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -21645,6 +21737,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 6145694,
     "lastYearSocialInsurance": 623659,
     "hasSpouse": false,
@@ -21663,6 +21756,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7331972,
     "lastYearSocialInsurance": 167029,
     "hasSpouse": false,
@@ -21681,6 +21775,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6939567,
     "lastYearSocialInsurance": 671076,
     "hasSpouse": false,
@@ -21699,6 +21794,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4086186,
     "lastYearSocialInsurance": 343992,
     "hasSpouse": false,
@@ -21717,6 +21813,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6166647,
     "lastYearSocialInsurance": 202368,
     "hasSpouse": false,
@@ -21735,6 +21832,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6899246,
     "lastYearSocialInsurance": 953049,
     "hasSpouse": false,
@@ -21753,6 +21851,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7544601,
     "lastYearSocialInsurance": 314623,
     "hasSpouse": true,
@@ -21771,6 +21870,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6454136,
     "lastYearSocialInsurance": 329376,
     "hasSpouse": false,
@@ -21789,6 +21889,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 39788,
     "lastYearSocialInsurance": 1805,
     "hasSpouse": false,
@@ -21807,6 +21908,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4651828,
     "lastYearSocialInsurance": 188105,
     "hasSpouse": true,
@@ -21825,6 +21927,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7238384,
     "lastYearSocialInsurance": 529390,
     "hasSpouse": false,
@@ -21843,6 +21946,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4829512,
     "lastYearSocialInsurance": 519379,
     "hasSpouse": false,
@@ -21861,6 +21965,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3442883,
     "lastYearSocialInsurance": 98864,
     "hasSpouse": false,
@@ -21879,6 +21984,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1640724,
     "lastYearSocialInsurance": 113942,
     "hasSpouse": true,
@@ -21897,6 +22003,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 1542119,
     "lastYearSocialInsurance": 201540,
     "hasSpouse": false,
@@ -21905,7 +22012,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 892119,
+    "income": 802119,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -21915,6 +22022,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1584491,
     "lastYearSocialInsurance": 150906,
     "hasSpouse": false,
@@ -21923,7 +22031,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 934491,
+    "income": 844491,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -21933,6 +22041,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1378774,
     "lastYearSocialInsurance": 50043,
     "hasSpouse": false,
@@ -21951,6 +22060,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2311090,
     "lastYearSocialInsurance": 275866,
     "hasSpouse": false,
@@ -21969,6 +22079,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 8542870,
     "lastYearSocialInsurance": 626073,
     "hasSpouse": false,
@@ -21987,6 +22098,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7058836,
     "lastYearSocialInsurance": 1091804,
     "hasSpouse": false,
@@ -22005,6 +22117,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8315426,
     "lastYearSocialInsurance": 666603,
     "hasSpouse": false,
@@ -22023,6 +22136,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3877262,
     "lastYearSocialInsurance": 397447,
     "hasSpouse": false,
@@ -22041,6 +22155,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 5874901,
     "lastYearSocialInsurance": 28125,
     "hasSpouse": false,
@@ -22059,6 +22174,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2769770,
     "lastYearSocialInsurance": 139863,
     "hasSpouse": false,
@@ -22077,6 +22193,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7730848,
     "lastYearSocialInsurance": 1156630,
     "hasSpouse": false,
@@ -22095,6 +22212,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 455552,
     "lastYearSocialInsurance": 66850,
     "hasSpouse": false,
@@ -22113,6 +22231,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2824125,
     "lastYearSocialInsurance": 273351,
     "hasSpouse": true,
@@ -22131,6 +22250,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4480809,
     "lastYearSocialInsurance": 131616,
     "hasSpouse": true,
@@ -22149,6 +22269,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8467649,
     "lastYearSocialInsurance": 224855,
     "hasSpouse": false,
@@ -22167,6 +22288,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6777721,
     "lastYearSocialInsurance": 608977,
     "hasSpouse": false,
@@ -22185,6 +22307,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3291726,
     "lastYearSocialInsurance": 483436,
     "hasSpouse": false,
@@ -22203,6 +22326,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1372303,
     "lastYearSocialInsurance": 186928,
     "hasSpouse": false,
@@ -22221,6 +22345,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2855445,
     "lastYearSocialInsurance": 83987,
     "hasSpouse": false,
@@ -22239,6 +22364,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7105180,
     "lastYearSocialInsurance": 982629,
     "hasSpouse": false,
@@ -22257,6 +22383,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 5286919,
     "lastYearSocialInsurance": 317232,
     "hasSpouse": false,
@@ -22275,6 +22402,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6383803,
     "lastYearSocialInsurance": 211964,
     "hasSpouse": true,
@@ -22293,6 +22421,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7298982,
     "lastYearSocialInsurance": 416967,
     "hasSpouse": false,
@@ -22311,6 +22440,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6486077,
     "lastYearSocialInsurance": 40233,
     "hasSpouse": false,
@@ -22329,6 +22459,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2707499,
     "lastYearSocialInsurance": 301548,
     "hasSpouse": false,
@@ -22347,6 +22478,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 8140150,
     "lastYearSocialInsurance": 1238244,
     "hasSpouse": false,
@@ -22365,6 +22497,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 646201,
     "lastYearSocialInsurance": 103025,
     "hasSpouse": false,
@@ -22383,6 +22516,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 665790,
     "lastYearSocialInsurance": 30529,
     "hasSpouse": false,
@@ -22391,7 +22525,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 15790,
+    "income": 0,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -22401,6 +22535,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3933477,
     "lastYearSocialInsurance": 178395,
     "hasSpouse": false,
@@ -22419,6 +22554,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8275339,
     "lastYearSocialInsurance": 1136936,
     "hasSpouse": true,
@@ -22437,6 +22573,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 1256207,
     "lastYearSocialInsurance": 67586,
     "hasSpouse": false,
@@ -22445,7 +22582,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 606207,
+    "income": 516207,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -22455,6 +22592,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2606071,
     "lastYearSocialInsurance": 111733,
     "hasSpouse": true,
@@ -22473,6 +22611,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3146239,
     "lastYearSocialInsurance": 182190,
     "hasSpouse": false,
@@ -22491,6 +22630,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 5644948,
     "lastYearSocialInsurance": 703925,
     "hasSpouse": false,
@@ -22509,6 +22649,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7558753,
     "lastYearSocialInsurance": 15890,
     "hasSpouse": false,
@@ -22527,6 +22668,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8126475,
     "lastYearSocialInsurance": 83203,
     "hasSpouse": false,
@@ -22545,6 +22687,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 357772,
     "lastYearSocialInsurance": 35696,
     "hasSpouse": false,
@@ -22563,6 +22706,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1042316,
     "lastYearSocialInsurance": 96088,
     "hasSpouse": false,
@@ -22571,7 +22715,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 392316,
+    "income": 302316,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -22581,6 +22725,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8029388,
     "lastYearSocialInsurance": 1015815,
     "hasSpouse": false,
@@ -22599,6 +22744,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 3263585,
     "lastYearSocialInsurance": 215534,
     "hasSpouse": true,
@@ -22617,6 +22763,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7561192,
     "lastYearSocialInsurance": 1127699,
     "hasSpouse": true,
@@ -22635,6 +22782,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4748329,
     "lastYearSocialInsurance": 245601,
     "hasSpouse": false,
@@ -22653,6 +22801,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8376267,
     "lastYearSocialInsurance": 977664,
     "hasSpouse": true,
@@ -22671,6 +22820,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 323417,
     "lastYearSocialInsurance": 18449,
     "hasSpouse": true,
@@ -22689,6 +22839,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8111649,
     "lastYearSocialInsurance": 281062,
     "hasSpouse": false,
@@ -22707,6 +22858,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8049207,
     "lastYearSocialInsurance": 567392,
     "hasSpouse": true,
@@ -22725,6 +22877,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7902106,
     "lastYearSocialInsurance": 746572,
     "hasSpouse": false,
@@ -22743,6 +22896,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6066904,
     "lastYearSocialInsurance": 309995,
     "hasSpouse": false,
@@ -22761,6 +22915,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2193877,
     "lastYearSocialInsurance": 315466,
     "hasSpouse": true,
@@ -22769,8 +22924,8 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1454400,
-    "taxableIncome": 48000,
+    "income": 1453000,
+    "taxableIncome": 47000,
     "incomeLevy": 0,
     "perCapita": 5000,
     "annual": 5000,
@@ -22779,6 +22934,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1713084,
     "lastYearSocialInsurance": 271983,
     "hasSpouse": false,
@@ -22787,16 +22943,17 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 1063084,
-    "taxableIncome": 361000,
-    "incomeLevy": 33600,
+    "income": 973084,
+    "taxableIncome": 271000,
+    "incomeLevy": 24600,
     "perCapita": 6200,
-    "annual": 39800,
-    "monthly": 3316
+    "annual": 30800,
+    "monthly": 2566
    }
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3424121,
     "lastYearSocialInsurance": 440836,
     "hasSpouse": false,
@@ -22815,6 +22972,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8132425,
     "lastYearSocialInsurance": 87873,
     "hasSpouse": false,
@@ -22833,6 +22991,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 5697751,
     "lastYearSocialInsurance": 422983,
     "hasSpouse": false,
@@ -22851,6 +23010,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 2714615,
     "lastYearSocialInsurance": 89940,
     "hasSpouse": true,
@@ -22869,6 +23029,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6348492,
     "lastYearSocialInsurance": 362466,
     "hasSpouse": true,
@@ -22887,6 +23048,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1070925,
     "lastYearSocialInsurance": 151950,
     "hasSpouse": false,
@@ -22895,7 +23057,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 420925,
+    "income": 330925,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -22905,6 +23067,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 3860170,
     "lastYearSocialInsurance": 527872,
     "hasSpouse": true,
@@ -22923,6 +23086,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8368334,
     "lastYearSocialInsurance": 1191380,
     "hasSpouse": false,
@@ -22941,6 +23105,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 8529737,
     "lastYearSocialInsurance": 852470,
     "hasSpouse": false,
@@ -22959,6 +23124,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4724146,
     "lastYearSocialInsurance": 172039,
     "hasSpouse": true,
@@ -22977,6 +23143,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6323360,
     "lastYearSocialInsurance": 717708,
     "hasSpouse": false,
@@ -22995,6 +23162,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 3474173,
     "lastYearSocialInsurance": 136996,
     "hasSpouse": false,
@@ -23013,6 +23181,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6679037,
     "lastYearSocialInsurance": 361257,
     "hasSpouse": false,
@@ -23031,6 +23200,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 1800600,
     "lastYearSocialInsurance": 148010,
     "hasSpouse": true,
@@ -23039,7 +23209,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 1150600,
+    "income": 1060600,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -23049,6 +23219,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 5975036,
     "lastYearSocialInsurance": 550149,
     "hasSpouse": false,
@@ -23067,6 +23238,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 6037104,
     "lastYearSocialInsurance": 115418,
     "hasSpouse": false,
@@ -23085,6 +23257,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 8790021,
     "lastYearSocialInsurance": 1079429,
     "hasSpouse": false,
@@ -23103,6 +23276,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2824495,
     "lastYearSocialInsurance": 296849,
     "hasSpouse": true,
@@ -23121,6 +23295,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4554067,
     "lastYearSocialInsurance": 686613,
     "hasSpouse": false,
@@ -23139,6 +23314,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4321350,
     "lastYearSocialInsurance": 492100,
     "hasSpouse": false,
@@ -23157,6 +23333,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1183053,
     "lastYearSocialInsurance": 93919,
     "hasSpouse": false,
@@ -23165,7 +23342,7 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 533053,
+    "income": 443053,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -23175,6 +23352,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 410383,
     "lastYearSocialInsurance": 63496,
     "hasSpouse": true,
@@ -23193,6 +23371,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6869385,
     "lastYearSocialInsurance": 100358,
     "hasSpouse": false,
@@ -23211,6 +23390,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7013393,
     "lastYearSocialInsurance": 574255,
     "hasSpouse": true,
@@ -23229,6 +23409,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 5818891,
     "lastYearSocialInsurance": 636796,
     "hasSpouse": false,
@@ -23247,6 +23428,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 6000972,
     "lastYearSocialInsurance": 448839,
     "hasSpouse": false,
@@ -23265,6 +23447,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 2919318,
     "lastYearSocialInsurance": 416020,
     "hasSpouse": true,
@@ -23283,6 +23466,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 1266827,
     "lastYearSocialInsurance": 77965,
     "hasSpouse": false,
@@ -23301,6 +23485,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 3214920,
     "lastYearSocialInsurance": 419669,
     "hasSpouse": true,
@@ -23319,6 +23504,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7346994,
     "lastYearSocialInsurance": 81707,
     "hasSpouse": false,
@@ -23337,6 +23523,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 4235296,
     "lastYearSocialInsurance": 141552,
     "hasSpouse": true,
@@ -23355,6 +23542,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 2269738,
     "lastYearSocialInsurance": 44735,
     "hasSpouse": true,
@@ -23373,6 +23561,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 7853445,
     "lastYearSocialInsurance": 711587,
     "hasSpouse": false,
@@ -23391,6 +23580,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8936618,
     "lastYearSocialInsurance": 573899,
     "hasSpouse": false,
@@ -23409,6 +23599,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 7546520,
     "lastYearSocialInsurance": 152672,
     "hasSpouse": false,
@@ -23427,6 +23618,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 4851449,
     "lastYearSocialInsurance": 64707,
     "hasSpouse": false,
@@ -23445,6 +23637,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 8598879,
     "lastYearSocialInsurance": 1163413,
     "hasSpouse": false,
@@ -23463,6 +23656,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 692109,
     "lastYearSocialInsurance": 1425,
     "hasSpouse": false,
@@ -23471,7 +23665,7 @@
     "perCapita": 6200
    },
    "expected": {
-    "income": 42109,
+    "income": 0,
     "taxableIncome": 0,
     "incomeLevy": 0,
     "perCapita": 0,
@@ -23481,6 +23675,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 6275096,
     "lastYearSocialInsurance": 54687,
     "hasSpouse": false,
@@ -23499,6 +23694,7 @@
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 831255,
     "lastYearSocialInsurance": 127798,
     "hasSpouse": false,
@@ -23517,6 +23713,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 4509267,
     "lastYearSocialInsurance": 483257,
     "hasSpouse": false,
@@ -23535,6 +23732,7 @@
   },
   {
    "input": {
+    "incomeYear": 2027,
     "lastYearSalary": 1582619,
     "lastYearSocialInsurance": 23693,
     "hasSpouse": false,
@@ -23543,16 +23741,17 @@
     "perCapita": 5000
    },
    "expected": {
-    "income": 932619,
-    "taxableIncome": 478000,
-    "incomeLevy": 45300,
+    "income": 842619,
+    "taxableIncome": 388000,
+    "incomeLevy": 36300,
     "perCapita": 5000,
-    "annual": 50300,
-    "monthly": 4191
+    "annual": 41300,
+    "monthly": 3441
    }
   },
   {
    "input": {
+    "incomeYear": 2025,
     "lastYearSalary": 7531436,
     "lastYearSocialInsurance": 231732,
     "hasSpouse": true,
@@ -23571,6 +23770,7 @@
   },
   {
    "input": {
+    "incomeYear": 2026,
     "lastYearSalary": 5612991,
     "lastYearSocialInsurance": 748447,
     "hasSpouse": true,

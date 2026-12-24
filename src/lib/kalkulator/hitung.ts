@@ -477,12 +477,37 @@ export function nationalPensionLumpSum(months: number): number {
 }
 
 // =============================================================================
-// 住民税 (令和8年度)
+// 住民税 (dari gaji tahun sebelumnya)
 // =============================================================================
 
-export function residentSalaryIncome(salary: number): number {
-  if (salary < 651000) return 0;
-  if (salary < 1900000) return salary - 650000;
+/** Tahun gaji yang aturan 住民税-nya sudah diumumkan. */
+export const residentIncomeYears = [2025, 2026, 2027] as const;
+
+/** 給与所得控除 paling sedikit. Gaji 2026 dan 2027: 690.000 + khusus 50.000. */
+export function residentMinimumSalaryDeduction(incomeYear: number): number {
+  return incomeYear <= 2025 ? 650000 : 740000;
+}
+
+/** Batas penghasilan setahun pasangan/keluarga yang masih bisa ditanggung. */
+export function residentDependentIncomeLimit(incomeYear: number): number {
+  return incomeYear <= 2025 ? 580000 : 620000;
+}
+
+export function residentSalaryIncome(
+  salary: number,
+  incomeYear: number,
+): number {
+  const minimum = residentMinimumSalaryDeduction(incomeYear);
+  if (salary < minimum + 1000) return 0;
+  if (incomeYear <= 2025) {
+    if (salary < 1900000) return salary - minimum;
+  } else {
+    // Tepat di bawah 2,2 juta tabel resminya bertingkat.
+    if (salary < 2191000) return salary - minimum;
+    if (salary < 2193000) return 1451000;
+    if (salary < 2196000) return 1453000;
+    if (salary < 2200000) return 1456000;
+  }
   const rounded = idiv(salary, 4000) * 4000;
   if (salary < 3600000) return idiv(rounded * 7, 10) - 80000;
   if (salary < 6600000) return idiv(rounded * 8, 10) - 440000;
@@ -500,6 +525,7 @@ export type ResidentTaxResult = {
 };
 
 export function calculateResidentTax({
+  incomeYear,
   lastYearSalary,
   lastYearSocialInsurance,
   hasSpouse = false,
@@ -507,6 +533,7 @@ export function calculateResidentTax({
   specificDependents = 0,
   perCapita = 5000,
 }: {
+  incomeYear: number;
   lastYearSalary: number;
   lastYearSocialInsurance: number;
   hasSpouse?: boolean;
@@ -514,7 +541,7 @@ export function calculateResidentTax({
   specificDependents?: number;
   perCapita?: number;
 }): ResidentTaxResult {
-  const income = residentSalaryIncome(lastYearSalary);
+  const income = residentSalaryIncome(lastYearSalary, incomeYear);
   const people = (hasSpouse ? 1 : 0) + dependents + specificDependents;
 
   const incomeLevyFree =

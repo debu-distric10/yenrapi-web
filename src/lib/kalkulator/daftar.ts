@@ -31,9 +31,9 @@ export const daftarKalkulator = [
   {
     slug: "pajak-penduduk",
     judul: "Pajak Penduduk (住民税)",
-    ringkas: "Perkiraan 住民税 dari gaji tahun lalu.",
+    ringkas: "Perkiraan 住民税 dari gaji setahun.",
     deskripsi:
-      "Perkiraan pajak penduduk (住民税 jūminzei) 令和8年度 dari gaji dan iuran asuransi tahun lalu.",
+      "Perkiraan pajak penduduk (住民税 jūminzei) dari gaji dan iuran asuransi setahun, untuk gaji 2025, 2026, dan 2027.",
   },
   {
     slug: "nenkin",
