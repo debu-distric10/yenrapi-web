@@ -28,6 +28,9 @@ export const metadata: Metadata = {
     "Aplikasi keuangan gratis untuk orang Indonesia di Jepang: slip gaji, " +
     "kiriman ke Indonesia, tabungan Yen & Rupiah, kalkulator gaji & pajak. " +
     "Data terenkripsi di HP-mu, tanpa iklan.",
+  // Satu alamat utama per halaman: "./" = alamat halaman itu sendiri, jadi
+  // /coba?dari=... dan /coba.html tidak dihitung Google sebagai halaman kembar.
+  alternates: { canonical: "./" },
   // Gambar pratinjau saat tautan dibagikan (WhatsApp, Facebook, LINE):
   // src/app/opengraph-image.jpg.
   openGraph: { type: "website", siteName: situs.nama, locale: "id_ID" },

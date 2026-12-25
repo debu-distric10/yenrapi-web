@@ -2,14 +2,17 @@
  * Supaya orang yang mengetik di Google menemukan situs ini, dan kita tahu
  * jalur mana yang benar-benar mendatangkan pemasangan.
  */
-import { existsSync, readdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
 import { asalDari, tautanPlay } from "./asal";
 import { daftarKalkulator } from "./kalkulator/daftar";
 import { situs } from "./situs";
+
+// Huruf situs dibuat oleh Next saat build; di tes cukup nama kosong.
+vi.mock("next/font/local", () => ({ default: () => ({ variable: "" }) }));
 
 const app = join(process.cwd(), "src", "app");
 
@@ -32,6 +35,24 @@ describe("peta situs untuk Google", () => {
     const r = robots();
     expect(r.rules).toEqual({ userAgent: "*", allow: "/" });
     expect(r.sitemap).toBe(`${situs.alamat}/sitemap.xml`);
+  });
+});
+
+describe("satu alamat utama per halaman", () => {
+  // /coba?dari=panduan dan /coba.html berisi halaman yang sama dengan /coba.
+  // Tanpa penanda ini Google bisa menganggapnya halaman kembar.
+  it("tiap halaman menunjuk ke alamatnya sendiri", async () => {
+    const { metadata } = await import("@/app/layout");
+    expect(metadata.alternates?.canonical).toBe("./");
+    expect(String(metadata.metadataBase)).toBe(`${situs.alamat}/`);
+  });
+});
+
+describe("keterangan di Google", () => {
+  // Achmad, 14 Des 2026: nanti pengguna perlu masuk dengan akun.
+  it.each(semuaHalaman())("%s tidak menulis 'tanpa akun'", (alamat) => {
+    const kode = readFileSync(join(app, alamat, "page.tsx"), "utf8");
+    expect(kode.slice(0, kode.indexOf("export default"))).not.toMatch(/tanpa akun/i);
   });
 });
 

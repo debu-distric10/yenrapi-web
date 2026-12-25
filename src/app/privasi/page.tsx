@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Kebijakan Privasi",
   description:
     "Kebijakan privasi aplikasi YenRapi: catatan keuangan disimpan terenkripsi " +
-    "di HP pengguna. Tanpa akun YenRapi, iklan, atau pelacakan.",
+    "di HP pengguna. Tanpa iklan dan tanpa pelacakan.",
 };
 
 /** Alamat tetap: /privasi.html (dipakai di Google Play dan App Store). */
