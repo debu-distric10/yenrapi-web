@@ -3,6 +3,7 @@ import { Gajian } from "@/components/beranda/Gajian";
 import { IstilahHariIni, TahukahKamu } from "@/components/beranda/Harian";
 import styles from "@/components/beranda/beranda.module.css";
 import { Ikon, type NamaIkon } from "@/components/Ikon";
+import { tautanPlay } from "@/lib/asal";
 import { aset, situs } from "@/lib/situs";
 
 /** Screenshot dari aplikasi demo berdata palsu (sama dengan halaman Perjalanan). */
@@ -84,7 +85,9 @@ export default function BerandaPage() {
           </p>
           <Link
             className={styles.tombolUtama}
-            href={situs.playStore ?? "/coba"}
+            href={
+              situs.playStore ? tautanPlay(situs.playStore, "beranda") : "/coba"
+            }
           >
             {situs.playStore ? "Unduh di Google Play" : "Coba duluan di Android"}
             <Ikon nama="panah" ukuran={18} tebal={2.4} />

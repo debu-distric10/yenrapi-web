@@ -1,6 +1,7 @@
 /** Data situs yang dipakai di banyak halaman. */
 export const situs = {
   nama: "YenRapi",
+  alamat: "https://yenrapi.rapikita.com",
   slogan: "Keuangan rapi untuk orang Indonesia di Jepang",
   email: "yenrapi.app@gmail.com",
   /** Diisi setelah aplikasi tayang di Google Play. */

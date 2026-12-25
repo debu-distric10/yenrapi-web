@@ -19,6 +19,7 @@ const jakarta = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(situs.alamat),
   title: {
     default: `${situs.nama} — ${situs.slogan}`,
     template: `%s · ${situs.nama}`,
@@ -27,6 +28,9 @@ export const metadata: Metadata = {
     "Aplikasi keuangan gratis untuk orang Indonesia di Jepang: slip gaji, " +
     "kiriman ke Indonesia, tabungan Yen & Rupiah, kalkulator gaji & pajak. " +
     "Data terenkripsi di HP-mu, tanpa iklan.",
+  // Gambar pratinjau saat tautan dibagikan (WhatsApp, Facebook, LINE):
+  // src/app/opengraph-image.jpg.
+  openGraph: { type: "website", siteName: situs.nama, locale: "id_ID" },
 };
 
 export const viewport: Viewport = {

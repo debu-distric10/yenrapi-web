@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AjakanPasang } from "@/components/AjakanPasang";
 import { afiliasiUntuk } from "@/lib/afiliasi";
 import { infoPanduan } from "@/lib/panduan";
 
@@ -157,6 +158,10 @@ export default function KirimUangPage() {
             layanannya.
           </p>
         </article>
+        <AjakanPasang dari="panduan-kirim-uang">
+          Catat tiap kiriman beserta kurs dan biayanya di YenRapi, lalu lihat
+          total biaya kirimmu setahun. Tanpa iklan.
+        </AjakanPasang>
       </div>
     </div>
   );

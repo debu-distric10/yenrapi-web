@@ -313,6 +313,18 @@ body {
   padding-top: 32px;
 }
 
+/* Ajakan memasang di bawah kalkulator, istilah, dan panduan */
+.ajakan {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.ajakan p {
+  margin: 0;
+}
+
 .prose {
   max-width: 760px;
   margin: 0 auto;

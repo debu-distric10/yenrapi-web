@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AjakanPasang } from "@/components/AjakanPasang";
 import { Kuis } from "@/components/kuis/Kuis";
 
 export const metadata: Metadata = {
@@ -15,6 +16,10 @@ export default function KuisPage() {
       <p className="muted" style={{ fontSize: 13, textAlign: "center" }}>
         Tidak ada yang disimpan atau dikirim. Cuma untuk seru-seruan.
       </p>
+      <AjakanPasang dari="kuis">
+        Mau baca slip gajimu sendiri? Foto slipnya di YenRapi, artinya
+        dijelaskan dalam bahasa Indonesia. Tanpa iklan.
+      </AjakanPasang>
     </div>
   );
 }

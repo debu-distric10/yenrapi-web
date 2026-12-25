@@ -6,7 +6,7 @@ import { infoKalkulator } from "@/lib/kalkulator/daftar";
 const info = infoKalkulator("kurs");
 
 export const metadata: Metadata = {
-  title: info.judul,
+  title: info.judulGoogle,
   description: info.deskripsi,
 };
 

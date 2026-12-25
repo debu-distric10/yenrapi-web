@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { AjakanPasang } from "@/components/AjakanPasang";
 import { CariIstilah } from "@/components/istilah/CariIstilah";
 import data from "@/lib/istilah.json";
 
 export const metadata: Metadata = {
-  title: "Istilah Jepang di slip gaji & administrasi",
+  title: "Arti istilah slip gaji Jepang (kanji & romaji)",
   description:
-    "Arti istilah Jepang yang sering ditemui pekerja Indonesia: 給与明細, 手取り (tedori), 控除 (kōjo), 厚生年金, 住民税, 在留カード, dan lainnya — dijelaskan dalam bahasa Indonesia.",
+    "Arti istilah Jepang yang sering ditemui pekerja Indonesia: 給与明細, 手取り (tedori), 控除 (kōjo), 厚生年金, 住民税, dan lainnya, dijelaskan dalam bahasa Indonesia.",
 };
 
 export default function IstilahPage() {
@@ -17,6 +18,10 @@ export default function IstilahPage() {
         asuransi, dan administrasi — sama dengan panduan di aplikasi YenRapi.
       </p>
       <CariIstilah />
+      <AjakanPasang dari="istilah">
+        Bingung dengan kanji di slip gajimu sendiri? Foto slipnya di YenRapi,
+        rinciannya dijelaskan dalam bahasa Indonesia. Tanpa iklan.
+      </AjakanPasang>
     </div>
   );
 }

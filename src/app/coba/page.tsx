@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { TombolToko } from "@/components/TombolToko";
 import { situs } from "@/lib/situs";
 
 export const metadata: Metadata = situs.playStore
   ? {
       title: "Pasang YenRapi",
       description:
-        "YenRapi sudah ada di Google Play dan App Store. Gratis, dan datanya tersimpan di HP sendiri.",
+        "YenRapi sudah ada di Google Play dan App Store. Gratis, dan datanya disimpan di HP sendiri.",
     }
   : {
       title: "Coba YenRapi duluan",
@@ -15,11 +16,11 @@ export const metadata: Metadata = situs.playStore
     };
 
 export default function CobaPage() {
-  return situs.playStore ? <SudahTayang play={situs.playStore} /> : <UjiTertutup />;
+  return situs.playStore ? <SudahTayang /> : <UjiTertutup />;
 }
 
 /** Tampil setelah YenRapi tayang di Google Play. */
-function SudahTayang({ play }: { play: string }) {
+function SudahTayang() {
   return (
     <div className="wrap page prose">
       <h1>YenRapi sudah bisa dipasang 📱</h1>
@@ -32,14 +33,7 @@ function SudahTayang({ play }: { play: string }) {
         iPhone perlu iOS 15.5 atau lebih baru. Versi iPhone tersedia di App
         Store Jepang dan Indonesia.
       </p>
-      <p style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-        <a className="btn btn-accent" href={play} rel="noopener">
-          Buka di Google Play
-        </a>
-        <a className="btn btn-accent" href={situs.appStore} rel="noopener">
-          Buka di App Store
-        </a>
-      </p>
+      <TombolToko />
 
       <h2>Sudah jadi penguji?</h2>
       <ul>
@@ -60,7 +54,8 @@ function SudahTayang({ play }: { play: string }) {
           dulu sebelum disimpan.
         </li>
         <li>
-          Datamu hanya tersimpan di HP. Lihat{" "}
+          Datamu disimpan di HP, dan hanya dicadangkan ke Google Drive-mu
+          sendiri kalau kamu menyalakannya. Lihat{" "}
           <Link href="/privasi">Kebijakan Privasi</Link>.
         </li>
       </ul>
