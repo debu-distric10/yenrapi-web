@@ -218,13 +218,14 @@ export default function BerandaPage() {
 
       <section className={styles.pembuat}>
         <span className={styles.pembuatIkon}>
-          <Ikon nama="helm" ukuran={28} tebal={1.8} />
+          <Ikon nama="kode" ukuran={28} tebal={1.8} />
         </span>
         <div>
           <span className={styles.label}>Dari pembuat</span>
           <p>
-            Saya Achmad, pekerja konstruksi di Jepang, bukan programmer.
-            YenRapi saya buat dibantu AI, awalnya untuk mengatur gaji sendiri.
+            Saya Achmad, orang Indonesia di Jepang yang antusias dengan dunia IT
+            dan pemrograman dengan AI. YenRapi saya buat dibantu AI, awalnya untuk
+            mengatur gaji sendiri.
           </p>
           <p className={styles.semboyan}>Pelan-pelan, yang penting rapi.</p>
           <Link href="/tentang">Cerita lengkap & peran AI</Link>

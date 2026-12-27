@@ -25,8 +25,8 @@ export default function TentangPage() {
 
           <h2>Siapa yang membuat</h2>
           <p>
-            Nama saya Achmad, pekerja konstruksi asal Indonesia yang sudah lebih dari dua tahun
-            bekerja di Jepang. YenRapi saya buat sendiri, dibantu AI. Aplikasi ini lahir dari masalah yang dialami sendiri: bekerja jauh dari
+            Nama saya Achmad. Saya antusias dengan dunia IT dan pemrograman dengan AI, dan sudah
+            lebih dari dua tahun bekerja di Jepang. YenRapi saya buat sendiri, dibantu AI. Aplikasi ini lahir dari masalah yang dialami sendiri: bekerja jauh dari
             keluarga, bingung uang pergi ke mana, dan slip gaji yang penuh huruf Jepang.
           </p>
 

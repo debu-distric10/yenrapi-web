@@ -34,7 +34,7 @@ const jalur = {
   tanpaIklan: "M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM4 4l16 16",
   tanpaAkun: "M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM4 21c1-4 4-6 8-6s7 2 8 6M3 3l18 18",
   bulan: "M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z",
-  helm: "M4 14a8 8 0 0 1 16 0zM2 14h20M12 6v3",
+  kode: "M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16",
 } as const;
 
 export type NamaIkon = keyof typeof jalur;
