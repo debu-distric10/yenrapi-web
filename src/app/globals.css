@@ -352,6 +352,22 @@ body {
   font-size: 14px;
 }
 
+.prose .ulasan {
+  margin: 12px 0;
+  padding: 4px 0 4px 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.prose .ulasan p {
+  margin: 0;
+}
+
+.prose .ulasan footer {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .stack {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

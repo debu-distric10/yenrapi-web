@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { situs } from "@/lib/situs";
+import { daftarUlasan } from "@/lib/ulasan";
 
 export const metadata: Metadata = {
   title: "Tentang & AI",
@@ -14,7 +15,7 @@ export default function TentangPage() {
       <div className="prose">
         <article>
           <h1>Tentang YenRapi &amp; AI</h1>
-          <p className="meta">Dibuat oleh satu orang pekerja Indonesia di Jepang</p>
+          <p className="meta">Dibuat oleh Achmad, pekerja Indonesia di Jepang</p>
 
           <div className="note">
             <strong>Jawaban singkat:</strong> ya, sebagian kode YenRapi ditulis dengan bantuan AI
@@ -24,8 +25,8 @@ export default function TentangPage() {
 
           <h2>Siapa yang membuat</h2>
           <p>
-            YenRapi dibuat oleh satu orang pekerja Indonesia yang sudah lebih dari dua tahun
-            bekerja di Jepang. Aplikasi ini lahir dari masalah yang dialami sendiri: bekerja jauh dari
+            Nama saya Achmad, pekerja konstruksi asal Indonesia yang sudah lebih dari dua tahun
+            bekerja di Jepang. YenRapi saya buat sendiri, dibantu AI. Aplikasi ini lahir dari masalah yang dialami sendiri: bekerja jauh dari
             keluarga, bingung uang pergi ke mana, dan slip gaji yang penuh huruf Jepang.
           </p>
 
@@ -73,6 +74,52 @@ export default function TentangPage() {
               perusahaan, kantor pajak, atau kantor nenkin.
             </li>
           </ul>
+
+          <h2 id="pemeriksaan">Apa yang sudah diperiksa</h2>
+          <ul>
+            <li>
+              <strong>27 Desember 2026, enkripsi dan PIN.</strong> 33 tes otomatis untuk enkripsi
+              catatan, PIN, file cadangan, dan foto dijalankan ulang, semuanya lulus. Salah satunya
+              memastikan catatan tidak bisa dibaca dengan kunci yang salah.
+            </li>
+            <li>
+              <strong>20 November 2026, kode aplikasi.</strong> Kodenya ditinjau oleh AI, lalu
+              temuan beratnya dicek ulang satu per satu. Dari 12 temuan berat, 11 sudah
+              ditangani. Contohnya: salinan foto dokumen yang tertinggal di HP sekarang dihapus, dan
+              PIN profil sekarang diminta sebelum datanya ikut dicadangkan. Satu sisanya soal cara
+              menghitung pinjaman dan arisan di ringkasan, bukan soal keamanan.
+            </li>
+          </ul>
+          <p>
+            <strong>Yang perlu kamu tahu:</strong> YenRapi belum pernah diperiksa oleh perusahaan
+            keamanan dari luar. PIN di aplikasi menutup tampilan, jadi tetap pasang kunci layar di
+            HP-mu.
+          </p>
+
+          <h2 id="ulasan">Kata pengguna</h2>
+          {daftarUlasan.map((u) => (
+            <blockquote className="ulasan" key={`${u.nama}-${u.tanggal}`}>
+              <p>“{u.isi}”</p>
+              <footer>
+                {u.nama}, bintang {u.bintang} di {u.toko}, {u.tanggal}
+              </footer>
+            </blockquote>
+          ))}
+          <p>
+            Ulasan disalin apa adanya. Semua ulasan, termasuk yang mengkritik, bisa kamu baca di{" "}
+            {situs.playStore && (
+              <>
+                <a href={situs.playStore} rel="noopener">
+                  Google Play
+                </a>{" "}
+                dan{" "}
+              </>
+            )}
+            <a href={situs.appStore} rel="noopener">
+              App Store
+            </a>
+            .
+          </p>
 
           <h2>Kalau AI keliru</h2>
           <p>

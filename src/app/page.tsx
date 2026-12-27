@@ -223,8 +223,8 @@ export default function BerandaPage() {
         <div>
           <span className={styles.label}>Dari pembuat</span>
           <p>
-            Saya pekerja konstruksi di Jepang, bukan programmer. YenRapi saya
-            buat dibantu AI, awalnya untuk mengatur gaji sendiri.
+            Saya Achmad, pekerja konstruksi di Jepang, bukan programmer.
+            YenRapi saya buat dibantu AI, awalnya untuk mengatur gaji sendiri.
           </p>
           <p className={styles.semboyan}>Pelan-pelan, yang penting rapi.</p>
           <Link href="/tentang">Cerita lengkap & peran AI</Link>
